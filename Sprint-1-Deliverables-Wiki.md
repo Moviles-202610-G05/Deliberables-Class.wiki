@@ -15,3 +15,9 @@ This wiki serves as a centralized repository for all deliverables produced durin
 ## Team Members
 - **Frank Worman Garcia Eslava**  
   Student ID: **201912534**
+
+- **Sebastian Palma Mogollon**  
+  Student ID: **202222409**
+
+- **Miguel Castillo Hernández**  
+  Student ID: **201633992**
