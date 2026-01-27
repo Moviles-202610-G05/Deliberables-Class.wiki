@@ -16,7 +16,7 @@ This wiki serves as a centralized repository for all deliverables produced durin
 - **Frank Worman Garcia Eslava**  
   Student ID: **201912534**
 
-- **Sebastian Palma Mogollon**  
+- **Sebastián Palma Mogollon**     
   Student ID: **202222409**
 
 - **Miguel Castillo Hernández**  
