@@ -67,7 +67,7 @@ This interview explores the concept of a university marketplace and exchange app
 *Scenario 1 — Difficulty obtaining specific materials*
 Situation | What? | How? | Why? | Who?
 -- | -- | -- | -- | --
-1 | The interviewee needs to obtain specific materials for a laboratory for a subject | He had to go to specialty stores, and none of them had the material he needed. So he spent the whole afternoon searching around town until he finally found it in the last store he knew. | Highly specialized academic materials are not easy to find in regular stores. Students rely on trial and error searches, wasting significant time. | A college student in any semester who is looking for very specific materials for very specific subjects. 
+1 | The interviewee needs to obtain specific materials for a laboratory for a subject | He had to go to specialty stores, and none of them had the material he needed. So he spent the whole afternoon searching around town until he finally found it in the last store he knew. | Highly specialized academic materials are not easy to find in regular stores. Students rely on trial and error searches, wasting significant time. | A university student in any semester who is looking for very specific materials for very specific subjects. 
 
 *Scenario 2 — Accumulation of unused materials in perfect condition*
 Situation | What? | How? | Why? | Who?
