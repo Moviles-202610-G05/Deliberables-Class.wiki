@@ -62,6 +62,24 @@ This interview explores the concept of a university marketplace and exchange app
 - **Full interview transcript (document):**    
   [Interview transcript.docx](https://github.com/user-attachments/files/24948790/Interview.transcript.docx)
 
+### Interview structure
+
+Number | Question | Purpose |
+-- | -- | -- |
+1 | Could you tell us your name, semester, and major? | Learn about the interviewee's basic profile and academic background to contextualize their experiences.
+2 | For the different subjects you have studied at university, how do you get the materials you need? | Understanding behavior and daily habits when purchasing materials. 
+3 | Do you usually buy these materials new, second-hand, borrow them, or use other options? Why? | Identify preferences regarding obtaining the materials you need 
+4 | Could you tell us about a situation in which you needed a specific material for a course, and if it was difficult to obtain? | Capture a specific situation to identify areas for improvement and complications in the current process of obtaining materials. 
+5 | What specific steps did you take from the moment you realized you needed it until you finally got it? | Obtain detailed information about the process followed by students when they need materials.
+6 | Have you ever felt that the materials you bought for a course were wasted or forgotten? Any specific examples? | Explore the problem and identify patterns in materials that are not reused. 
+7 | Looking back at those materials you no longer use, what do you think prevented you from selling or giving them away to other students? | Understand the barriers and obstacles to selling or donating materials.
+8 | When you need to buy, sell, or exchange course materials, what do you usually do? |  Identify alternatives and current behaviors without suggesting any type of platform. 
+9 | Can you describe your experience in these situations in terms of confidence, organization, and safety? What problems did you encounter? | Identify the weaknesses of the solutions currently used by the student. 
+10 | Imagine there's a university marketplace/bartering app available now. How do you think you would use it in your daily student life? | Understanding use cases and integrating an application into students' routines.
+11 | What would make you feel confident about actually using the app? | Identify the key features and mechanisms necessary for using the application. 
+12 | How do you think your degree would have been different if such an app had existed before? | Validate the value proposition and potential impact.
+13 | Would you like to add anything about your experience with course materials, buying/selling, or an app of this type? | Capture additional information or topics not covered that the student considers relevant. 
+
 ### Observational Analysis — Method 1: What? How? Why? Who?
 
 *Scenario 1 — Difficulty obtaining specific materials*
