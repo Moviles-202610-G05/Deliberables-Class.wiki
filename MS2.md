@@ -22,7 +22,7 @@ This interview explores the idea of a campus interactive map application aimed a
 - **Full interview transcript (document):**    
   [Interview_transcript.docx](https://github.com/user-attachments/files/24925561/Interview_transcript.docx)
 
-- **Observational Analysis — Method 1: What? How? Why? Who?**
+### Observational Analysis — Method 1: What? How? Why? Who?
 
 *Scenario 1 — Fear of asking other students for directions*
 Situation | What? | How? | Why? | Who?
@@ -62,7 +62,7 @@ This interview explores the concept of a university marketplace and exchange app
 - **Full interview transcript (document):**    
   [Interview transcript.docx](https://github.com/user-attachments/files/24948790/Interview.transcript.docx)
 
-- **Observational Analysis — Method 1: What? How? Why? Who?**
+### Observational Analysis — Method 1: What? How? Why? Who?
 
 *Scenario 1 — Difficulty obtaining specific materials*
 Situation | What? | How? | Why? | Who?
