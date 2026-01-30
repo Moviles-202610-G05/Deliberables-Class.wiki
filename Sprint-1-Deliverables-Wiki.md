@@ -24,3 +24,6 @@ This wiki serves as a centralized repository for all deliverables produced durin
 
 - **Angel Felipe Restrepo Castillo**  
   Student ID: **201914073**
+
+- **Juan Sebastián Ardila López**  
+  Student ID: **202110171**
