@@ -306,7 +306,7 @@ Situation | What? | How? | Why? | Who?
 ![University marketplace / bartering app](https://github.com/user-attachments/assets/09a1628e-99e6-4ef9-8e9b-801a6758598b)
 [Link University marketplace / bartering app](https://github.com/user-attachments/assets/09a1628e-99e6-4ef9-8e9b-801a6758598b)
 
---
+---  
 
 ## Prototype
 
