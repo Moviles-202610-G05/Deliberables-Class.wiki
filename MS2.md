@@ -299,3 +299,6 @@ Situation | What? | How? | Why? | Who?
 
 ### First Journey map University gastronomic offer
 ![University gastronomic offer](https://github.com/user-attachments/assets/b26b65bf-9ed2-49ad-b3af-1d2d37a2b3d8)
+
+### Second Journey map University marketplace / bartering app
+<img width="1920" height="1080" alt="Customer Journey Map Brainstorm Whiteboard in Blue Pink Green Grey Spaced Color Blocks Style (1)" src="https://github.com/user-attachments/assets/6750d0cb-4fd2-4661-8a88-4e94cc427b88" />
