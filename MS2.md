@@ -13,14 +13,22 @@ This interview explores the idea of a campus interactive map application aimed a
 
 ### Interview Materials
 
-- **Full interview (audio):** 
-  [Full_interview.mp3](https://github.com/user-attachments/files/24925550/Full_interview.mp3) 
+- **Full interview (audio):** [Full_interview.mp3](https://github.com/user-attachments/files/24925550/Full_interview.mp3) 
   
-- **Relevant excerpts (audio):**  
-  [Relevant-parts-interview.mp3](https://github.com/user-attachments/files/24925556/Relevant-parts-interview.mp3)
+- **Relevant excerpts (audio):** [Relevant-parts-interview.mp3](https://github.com/user-attachments/files/24925556/Relevant-parts-interview.mp3)
 
-- **Full interview transcript (document):**    
-  [Interview_transcript.docx](https://github.com/user-attachments/files/24925561/Interview_transcript.docx)
+- **Full interview transcript (document):** [Interview_transcript.docx](https://github.com/user-attachments/files/24925561/Interview_transcript.docx)
+
+### Interview Structure
+
+Number | Question | Purpose
+-- | -- | --
+1 | Had you studied at Universidad de los Andes? | Confirm the interviewee’s direct experience with the university context to ensure relevance of the observations.
+2 | Do you remember how was your first day of classes at the university? | Explore initial impressions, emotions, and contextual factors affecting the first-day experience.
+3 | Was it difficult to get into the classroom? Were you able to get into your classroom? | Identify navigation-related difficulties and assess how challenging classroom location was for the interviewee.
+4 | Did you have any material that helped you find your class? And imagine a platform? | Understand existing tools or resources used for navigation and introduce the idea of a digital solution without bias.
+5 | Imagine that you are again in your first day. How would you get into your first class at the university? What would you do? Please be as detailed as possible. | Capture detailed behaviors, decision-making processes, and pain points when navigating the campus as a new student.
+6 | Imagine that after your first class a classmate told you about an app that helps you find your class inside the university. How would you imagine this app? What features you consider to be bare minimum of this app? | Identify expected features, minimum requirements, and perceived value of a campus navigation application from the user’s perspective.
 
 ### Observational Analysis — Method 1: What? How? Why? Who?
 
