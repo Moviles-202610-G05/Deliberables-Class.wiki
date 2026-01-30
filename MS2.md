@@ -299,8 +299,10 @@ Situation | What? | How? | Why? | Who?
 
 ### First Journey map University gastronomic offer
 ![University gastronomic offer](https://github.com/user-attachments/assets/b26b65bf-9ed2-49ad-b3af-1d2d37a2b3d8)
+[Link University gastronomic offer](https://github.com/user-attachments/assets/b26b65bf-9ed2-49ad-b3af-1d2d37a2b3d8)
 
 ### Second Journey map University marketplace / bartering app
 
 ![University marketplace / bartering app](https://github.com/user-attachments/assets/09a1628e-99e6-4ef9-8e9b-801a6758598b)
+[Link University marketplace / bartering app](https://github.com/user-attachments/assets/09a1628e-99e6-4ef9-8e9b-801a6758598b)
 
