@@ -235,3 +235,62 @@ Situation | What? | How? | Why? | Who?
 4 | The interviewee does not know all the spaces that the campus offers, he thinks that he is missing some places that it could be fun to get to them.| He doesn’t know all the places that the campus has so he normally goes to the places he knows, aboding discovering new places.| The campus is too big and he doesn´t know where to look and what is he missing | Last year university student that knows a big part of the campus, but he knows he is missing in things.
 
 ---
+
+## Interview 5: Los Andes Parking App (Angel Felipe Restrepo Castillo)
+
+**Brief summary:**  
+This interview explores parking and mobility experiences of a student at Universidad de los Andes, focusing on how campus parking availability affects daily routines and decision-making. Key topics include arrival patterns, informal coordination with classmates to secure spots, and the frequent occurrence of full lots that force drivers to use distant alternatives, adding roughly 10–20 minutes to their arrival time, higher cost, and feelings of insecurity about vehicle safety. It highlights temporal demand peaks (worse later in the morning), a complete lack of reliable pre-arrival information, and existing informal practices that reserve spaces.  
+
+### Interview Materials
+- **Full interview (audio):** 
+
+- **Relevant excerpts (audio):** 
+
+- **Full interview transcript (document):** [Interview transcript - Los Andes Parking App.pdf](https://github.com/user-attachments/files/24973111/Interview.transcript.-.Los.Andes.Parking.App.pdf)
+
+### Interview Structure
+
+
+Number | Question | Purpose
+-- | -- | --
+1  | Do you authorize the recording? | Ethical and legal consent to record the interview.  
+2  | What is your name? What do you study? | Contextualize the interviewee's profile.                           
+3  | What is your main means of transportation and why? | Understand if they use a car and their motivations for mobility.            
+4  | What is your typical arrival at campus and the process until you park? | Identify the routine of the interviewee.             
+5      |Do you have a designated parking spot with someone?                     | Probing question to confirm the information provided by the student, since he stated he usually has a designated space with a trusted parking lot.                  
+6      | When you can't find parking, what do you do?                      | Identify alternative behaviors in response to the problem.                 |
+7      | How long does it take you to park in those situations?              | Measure the impact over time.            |
+8      | A concrete example of a day with a problem and its consequences?         | Obtain a real story with emotional, economic, and academic impact.                                                    
+9      | Do you feel safer parking at the university?                    | Detect dimensions of safety and trust.       | 
+10     | Are there times of day when the problem worsens?                            | Demand Pattern Identifier.              | 
+11     | Have you changed your routine because of parking?              | See if the problem modifies daily behavior.                  | 
+12     | Do you check anything before coming to see what the parking situation will be like?                    | Determine if there is prior information or if there is total uncertainty.           | 
+13     | What do you think about being able to reserve parking?             | Validate acceptance of a reservation-type solution.                     | 
+14     | What do you think about paying to reserve or being penalized for not showing up?                  | Measure tolerance to the economic model/incentives.                           | 
+15     | If you knew information before arriving, what would be the most important?                | Identify the most valuable data (availability, location, price).                        | 
+16     | What would generate trust in a reservation system?                 | Detect trust factors (people, service, severity).                         | 
+17     | How would your experience change if the problem didn't exist?                  | Measure the perceived impact of the problem.                  | 
+18     | Anything else you'd like to add on the topic?                  | Capture insights not guided by the questions.                           | 
+
+
+### Observational Analysis — Method 1: What? How? Why? Who?
+
+*Scenario 1 — Student coordinates with friends to secure parking.*
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+1 | The interviewee discuss with his friends about getting a parking lot reserved for the next day. | He aproches to a parking service and asks if they can save him a spot for certain hour. | The university´s parking lot is always full so he needs to ensure a spot to avoid issues. | Students who depend on their own vehicle and do not have a guaranteed parking lot. 
+
+*Scenario 2 — There are no spaces available in the usual parking lot.*
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+2 |  The student was unable to reserve a parking lot with his trusted parking service. | The university´s parking lot is full and his trusted parking service do not have availability to reserve him a spot.| Parking lots are very limited and not all students will be able to get one. | Student from Los Andes who uses his personal car to arrive to class and do not have a designated parking lot. 
+
+*Scenario 3 — Discovering new parking lot.*
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+3 | Finding no space on campus, he drives to external parking lots. | He drives around the university looking for parking, which leads him to places further away from the university and unfamiliar. | Overcrowding of the campus parking lot's internal capacity; preference for nearby places that become full; lack of nearby or poorly distributed alternatives. | Students forced to use unverified off-site parking lots.
+
+*Scenario 4 — Potential in a booking application.*
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+4 | The student believes that an application to reserve parking space at the university could be useful. | Through an application that shows available spaces on campus and the possibility of reserving them, with a monetary penalty in case of non-use to prevent misuse. | The student wants to avoid having to improvise when arriving at the university, thus avoiding being late to class and leaving their vehicle in unfamiliar places. |A student who wants to ensure he can get to university without any problems and wants to know his vehicle is safe. 
