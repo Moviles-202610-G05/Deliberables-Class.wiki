@@ -101,3 +101,70 @@ Situation | What? | How? | Why? | Who?
 Situation | What? | How? | Why? | Who?
 -- | -- | -- | -- | --
 4 | The interviewee rarely or never exchanges course materials with classmates or other students despite having useful materials and, on occasion, needing items that other students possess. | He always buys new materials in stores, never sells used materials, and occasionally gives materials away to friends who are taking courses he has already completed. This happens rarely, as most of his friends are in the same semester and taking identical courses, or he does not know other students who need the materials. | Students do not have organized channels to identify who needs the materials they have or who is selling materials they need. | A university student who has materials in good condition to sell or who needs to buy various materials.
+
+---
+
+## Interview 3: University gastronomic offer (Juan Sebastián Ardila López)
+
+**Brief summary:**  
+This interview explores the dining habits and decision-making processes of a student at Universidad de los Andes regarding campus food services. Key topics include the frequency of eating out (4–5 days a week), the balance between health and variety, and the influence of peer recommendations and social media on choosing restaurants. Santiago also highlights the importance of service speed and proximity to classrooms to manage tight schedules, as well as his average daily budget of 25,000 COP.
+
+### Interview Materials
+- **Full interview (audio):** [Full_Interview.mp3](https://github.com/user-attachments/files/24953834/Full_Interview.mp3)
+
+- **Relevant excerpts (audio):** [Summary.mp3](https://github.com/user-attachments/files/24954009/Summary.mp3)
+
+
+- **Full interview transcript (document):** [Transcript.docx](https://github.com/user-attachments/files/24954045/Transcript.docx)
+
+### Interview structure
+
+| Number | Question                                                                 | Purpose                                                                                                   |
+|--------|--------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
+| 1      | Could you tell us your name and last semester?                            | Establish the interviewee's profile to contextualize his tenure at the university. (Santiago, 2025-2) |
+| 2      | How many days a week do you eat at university restaurants?               | Determine the frequency of use and the size of the "market" for campus dining.                           |
+| 3      | What is your process for choosing what to eat each day?                  | Understand decision-making drivers, such as the balance between variety and healthy eating.             |
+| 4      | Who do you usually have lunch with?                                       | Identify the social nature of dining and how peer groups influence location choice.                     |
+| 5      | How important is the length of the line or wait time?                     | Capture a specific pain point (time management) and its impact on restaurant selection.                 |
+| 6      | How important is proximity to your next class?                            | Understand the geographical boundaries and mobility preferences within the campus.                      |
+| 7      | How did you first learn about the restaurants you frequent?              | Identify the "discovery" process, such as family recommendations (brothers) or social groups.           |
+| 8      | How common is it for you to repeat a restaurant in the same week?         | Explore loyalty patterns versus the desire for variety.                                                   |
+| 9      | Do you ever order delivery (domicilio) to the campus?                     | Identify alternatives to physical restaurant visits and the conditions that trigger that choice.       |
+| 10     | What was your average daily budget for lunch?                             | Establish the economic profile and price sensitivity of the student (approx. 25,000 COP).              |
+| 11     | Do you eat other meals like breakfast or dinner on campus?               | Understand the full scope of the student's daily nutritional needs at the university.                   |
+| 12     | Do you use social media or forums to find food offers?                    | Identify the role of digital platforms (e.g., Instagram) in influencing student consumption.           |
+| 13     | How does the food offer change during inter-semester periods?             | Explore seasonal challenges and areas for improvement in service continuity.                            |
+| 14     | How would you rate the dessert and sweet snack options?                  | Validate the variety of specific niches within the overall gastronomic offer.                           |
+
+
+### Observational Analysis — Method 1: What? How? Why? Who?
+
+*Scenario 1 — Maintaining a varied and balanced campus diet*
+
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+1 | The interviewee ensures a varied and balanced diet throughout the week | He tracks his previous meals and selects different cuisines, such as Mexican food or healthy bowls, to avoid repetition | He wants to maintain a healthy balance and avoid getting bored by eating the same thing every day | University student who eats at campus restaurants four to five days a week
+
+*Scenario 2 — Choosing food quickly between classes*
+
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+2 | The interviewee prioritizes speed and short wait times when choosing where to eat | He checks for lines at restaurants and avoids busy locations if he has a class starting soon | Short gaps between classes in early semesters make speed and agility essential for getting to class on time | Student with a tight academic schedule and limited time between classes
+
+*Scenario 3 — Discovering new restaurants through trusted recommendations*
+
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+3 | The interviewee discovers and selects new restaurants based on trusted social circles | He follows recommendations from siblings and friends whose tastes he knows well | Trusted peer and family opinions help him navigate and filter the wide variety of campus food options | Student who values social recommendations but is also willing to try places independently
+
+*Scenario 4 — Bringing food from home during inter-semester periods*
+
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+4 | The interviewee prefers bringing lunch from home during inter-semester periods | He avoids campus restaurants during breaks because many smaller local spots are inactive | The reduced gastronomic offer during breaks makes the available options feel repetitive and tiring over several weeks | Student taking classes during the university’s long inter-semester sessions
+
+*Scenario 5 — Managing a fixed daily budget for campus meals*
+
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+5 | The interviewee manages a specific daily budget for his campus meals | He allocates approximately 25,000 Colombian pesos for his daily lunch expenses | While prices for an average lunch have risen, he maintains this budget to access the varied offerings available | Senior student in his final semester (2025-2) at the university
