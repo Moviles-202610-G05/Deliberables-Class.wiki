@@ -122,7 +122,6 @@ This interview explores the dining habits and decision-making processes of a stu
 
 - **Relevant excerpts (audio):** [Summary.mp3](https://github.com/user-attachments/files/24954009/Summary.mp3)
 
-
 - **Full interview transcript (document):** [Transcript.docx](https://github.com/user-attachments/files/24954045/Transcript.docx)
 
 ### Interview structure
@@ -177,7 +176,7 @@ Situation | What? | How? | Why? | Who?
 -- | -- | -- | -- | --
 5 | The interviewee manages a specific daily budget for his campus meals | He allocates approximately 25,000 Colombian pesos for his daily lunch expenses | While prices for an average lunch have risen, he maintains this budget to access the varied offerings available | Senior student in his final semester (2025-2) at the university
 
-## Interview 4: Campus Interactive Map App (Migeul Castillo)
+## Interview 4: Campus Interactive Map App (Miguel Castillo)
 
 **Brief summary:**  
 This interview explores the idea of a campus interactive map application aimed at improving navigation inside the university. Key topics include common difficulties faced by students when locating classrooms and services, the usefulness of digital maps during the first weeks on campus, and potential features such as building layouts, accessibility information, and real-time guidance.
