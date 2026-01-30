@@ -1,8 +1,8 @@
 ## Selected Problems
+- Campus interactive map app  
+- University marketplace / bartering app  
 - University gastronomic offer  
 - Los Andes Parking App  
-- University marketplace / bartering app  
-- Campus interactive map app  
 
 ---
 
