@@ -297,5 +297,5 @@ Situation | What? | How? | Why? | Who?
 ---  
 ## Journey maps
 
-### First Journey map University gastronomic offe
-![WhatsApp Image 2026-01-30 at 3 12 24 PM](https://github.com/user-attachments/assets/b26b65bf-9ed2-49ad-b3af-1d2d37a2b3d8)
+### First Journey map University gastronomic offer
+![University gastronomic offer](https://github.com/user-attachments/assets/b26b65bf-9ed2-49ad-b3af-1d2d37a2b3d8)
