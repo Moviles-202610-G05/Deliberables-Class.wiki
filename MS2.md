@@ -306,3 +306,12 @@ Situation | What? | How? | Why? | Who?
 ![University marketplace / bartering app](https://github.com/user-attachments/assets/09a1628e-99e6-4ef9-8e9b-801a6758598b)
 [Link University marketplace / bartering app](https://github.com/user-attachments/assets/09a1628e-99e6-4ef9-8e9b-801a6758598b)
 
+--
+
+## Prototype
+
+We selected the University gastronomic offer as the main problem to address. Afterward, we conducted a brainstorming session to explore multiple ideas and identify potential features that should be included in the application. Based on these ideas, we designed a prototype that reflects the proposed solution.
+
+### Showcase of the prototype: [Video showcase](https://youtu.be/A89mP6pT4Yo)
+
+
