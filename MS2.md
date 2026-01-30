@@ -293,3 +293,10 @@ Situation | What? | How? | Why? | Who?
 Situation | What? | How? | Why? | Who?
 -- | -- | -- | -- | --
 4 | The student believes that an application to reserve parking space at the university could be useful. | Through an application that shows available spaces on campus and the possibility of reserving them, with a monetary penalty in case of non-use to prevent misuse. | The student wants to avoid having to improvise when arriving at the university, thus avoiding being late to class and leaving their vehicle in unfamiliar places. |A student who wants to ensure he can get to university without any problems and wants to know his vehicle is safe. 
+
+---  
+## Journey maps
+
+### First Journey map University gastronomic offe
+
+(https://github.com/user-attachments/assets/3beb161d-0ced-4005-b14c-ce3c8cbcb3b7)
