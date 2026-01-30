@@ -176,3 +176,62 @@ Situation | What? | How? | Why? | Who?
 Situation | What? | How? | Why? | Who?
 -- | -- | -- | -- | --
 5 | The interviewee manages a specific daily budget for his campus meals | He allocates approximately 25,000 Colombian pesos for his daily lunch expenses | While prices for an average lunch have risen, he maintains this budget to access the varied offerings available | Senior student in his final semester (2025-2) at the university
+
+## Interview 4: Campus Interactive Map App (Migeul Castillo)
+
+**Brief summary:**  
+This interview explores the idea of a campus interactive map application aimed at improving navigation inside the university. Key topics include common difficulties faced by students when locating classrooms and services, the usefulness of digital maps during the first weeks on campus, and potential features such as building layouts, accessibility information, and real-time guidance.
+
+### Interview Materials
+
+- **Full interview (audio):** [Full_interview.mp3](https://github.com/user-attachments/files/24969376/WhatsApp-Ptt-2026-01-28-at-5.26.03-PM.mp3)
+  
+- **Relevant excerpts (audio):** [Relevant-parts-interview.mp3]()
+
+- **Full interview transcript (document):** [Interview_transcript.pdf](https://github.com/user-attachments/files/24969248/WhatsApp.Ptt.2026-01-28.at.5.26.03.PM.1.pdf)
+
+### Interview Structure
+
+
+Number | Question | Purpose
+-- | -- | --
+1 | Could you tell us your name? | Establish a personal reference and create rapport with the interviewee for better engagement.
+2 | Can I record this interview? | Ensure that the interviewee is fin that he is being recorded.
+3 | What is your role at the university?  | Identify the interviewee’s relationship with the campus, as navigation needs differ by role.
+4 | In which semester and program are you? | Determine the interviewee’s level of familiarity with the campus environment.
+5 | How often do you move around the campus? | Measure exposure to navigation challenges and the relevance of orientation tools.
+6 | Do you remember how your first day of classes at the university was? | Explore initial orientation difficulties and emotional experiences related to campus navigation.
+7 | Was it difficult to get into the classroom? | Identify specific access or wayfinding problems inside campus buildings.
+8 | How often do you not find a class? | Quantify the frequency of disorientation and assess the severity of the navigation problem.
+9 | What types of locations are the most difficult for you to find? | Identify critical campus areas that should be prioritized in the interactive map design.
+10 | Do you think the current campus signage is clear and sufficient? | Evaluate the effectiveness of existing orientation systems on campus.
+11 | Have you ever used a physical or digital map of the university? | Establish prior experience with navigation tools and identify existing solutions.
+12 | If yes, what problems did you experience when using it? | Detect usability issues and functional gaps that the proposed app should address.
+13 | Would you find it useful to have an interactive university map application? | Validate user interest and perceived usefulness of the proposed solution.
+14 | Do you think such an app would help you save time when moving around campus? | Assess the perceived impact of the app on efficiency and mobility within the campus.
+15 | Do you know all the different spaces that the campus of the university offers? | Identify gaps in awareness of campus facilities that the app could help reduce.
+
+
+### Observational Analysis — Method 1: What? How? Why? Who?
+
+*Scenario 1 — Did not find a clasroom*
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+1 | The interviewee did not how to get to a specific classroom in his first semester.  | He tries to get to the block but when he arrived he did not find the specific classroom. | It was his first time when he was on de building and the signages to get to that class where unclear | First-year university student, new to campus. 
+
+*Scenario 2 — Had not fear to ask*
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+2 | When the interviewee was lost and did not know how to get to a specific point on campus, he asks a student or the staff in campus | When he is lost, he looks around to see if there is some near, he can ask where the classroom is or the please, he is looking fore | THe had no fear of getting lost and he thinks that the culture of misleading the students when they ask for instructions to get to a specific, please could change.| First-year university student, new to campus. unfamiliar with social dynamics
+
+*Scenario 3 — Now a days he knows where to go*
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+3 | Now a days the interviewee knows almost all the campus and knows how to get from one please to another without problem | At the beginning of the semester he checks where his classes are and he memories where he needs to go, so he doesn’t get lost | As he knows the common buildings, he needs to go he can find them easily and know how to get to the different class | Last year university student knew almost all the campus. 
+
+*Scenario 4 — He doesn’t know all the spaces that the campus offers*
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+4 | The interviewee does not know all the spaces that the campus offers, he thinks that he is missing some places that it could be fun to get to them.| He doesn’t know all the places that the campus has so he normally goes to the places he knows, aboding discovering new places.| The campus is too big and he doesn´t know where to look and what is he missing | Last year university student that knows a big part of the campus, but he knows he is missing in things.
+
+---
