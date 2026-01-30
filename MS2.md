@@ -298,5 +298,4 @@ Situation | What? | How? | Why? | Who?
 ## Journey maps
 
 ### First Journey map University gastronomic offe
-
-(https://github.com/user-attachments/assets/3beb161d-0ced-4005-b14c-ce3c8cbcb3b7)
+![WhatsApp Image 2026-01-30 at 3 12 24 PM](https://github.com/user-attachments/assets/b26b65bf-9ed2-49ad-b3af-1d2d37a2b3d8)
