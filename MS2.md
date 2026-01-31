@@ -241,9 +241,11 @@ Situation | What? | How? | Why? | Who?
 This interview explores parking and mobility experiences of a student at Universidad de los Andes, focusing on how campus parking availability affects daily routines and decision-making. Key topics include arrival patterns, informal coordination with classmates to secure spots, and the frequent occurrence of full lots that force drivers to use distant alternatives, adding roughly 10–20 minutes to their arrival time, higher cost, and feelings of insecurity about vehicle safety. It highlights temporal demand peaks (worse later in the morning), a complete lack of reliable pre-arrival information, and existing informal practices that reserve spaces.  
 
 ### Interview Materials
-- **Full interview (audio):** 
+- **Full interview (audio):** [Interview - Los Andes Parking App.mp3](https://github.com/user-attachments/files/24976557/Interview.-.Los.Andes.Parking.App.mp3)
 
-- **Relevant excerpts (audio):** 
+
+- **Relevant excerpts (audio):** [Interview summary - Los Andes Parking App.mp3](https://github.com/user-attachments/files/24976558/Interview.summary.-.Los.Andes.Parking.App.mp3)
+
 
 - **Full interview transcript (document):** [Interview transcript - Los Andes Parking App.pdf](https://github.com/user-attachments/files/24973111/Interview.transcript.-.Los.Andes.Parking.App.pdf)
 
@@ -307,7 +309,7 @@ Situation | What? | How? | Why? | Who?
 [Link University marketplace / bartering app](https://github.com/user-attachments/assets/09a1628e-99e6-4ef9-8e9b-801a6758598b)
 
 ---  
-## Brain storme evidence 
+## Brain storm evidence 
 
 ![Divergent and convection](https://github.com/user-attachments/assets/24091b03-442a-4590-9f13-257e11fce422)
 [Divergent and convection](https://github.com/user-attachments/assets/24091b03-442a-4590-9f13-257e11fce422)
@@ -318,7 +320,7 @@ Situation | What? | How? | Why? | Who?
 
 ## Prototype
 
-We selected the University gastronomic offer as the main problem to address. Afterward, we conducted a brainstorming session to explore multiple ideas and identify potential features that should be included in the application. Based on these ideas, we designed a prototype that reflects the proposed solution.
+We selected the University gastronomic offer as the main problem to address because we think it is a more interesting problem and one whose solution can have a real impact on students. Afterward, we conducted a brainstorming session to explore multiple ideas and identify potential features that should be included in the application. Based on these ideas, we designed a prototype that reflects the proposed solution.
 
 ### Showcase of the prototype: [Video showcase](https://youtu.be/A89mP6pT4Yo)
 
