@@ -315,8 +315,9 @@ Situation | What? | How? | Why? | Who?
 ---  
 ## Brain storm evidence 
 
-![Divergent and convection](https://github.com/user-attachments/assets/24091b03-442a-4590-9f13-257e11fce422)
-[Divergent and convection](https://github.com/user-attachments/assets/24091b03-442a-4590-9f13-257e11fce422)
+![Divergent and convection](https://github.com/user-attachments/assets/e3489cbd-8ff6-4a19-8280-d5e244fd9611)
+[Divergent and convection](https://github.com/user-attachments/assets/e3489cbd-8ff6-4a19-8280-d5e244fd9611)
+
 
 
 --- 
