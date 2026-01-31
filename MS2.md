@@ -307,6 +307,14 @@ Situation | What? | How? | Why? | Who?
 [Link University marketplace / bartering app](https://github.com/user-attachments/assets/09a1628e-99e6-4ef9-8e9b-801a6758598b)
 
 ---  
+## Brain storme evidence 
+
+![Divergent and convection](https://github.com/user-attachments/assets/24091b03-442a-4590-9f13-257e11fce422)
+[Divergent and convection](https://github.com/user-attachments/assets/24091b03-442a-4590-9f13-257e11fce422)
+
+
+--- 
+
 
 ## Prototype
 
