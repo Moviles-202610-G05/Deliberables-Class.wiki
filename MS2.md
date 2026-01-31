@@ -185,7 +185,7 @@ This interview explores the idea of a campus interactive map application aimed a
 
 - **Full interview (audio):** [Full_interview.mp3](https://github.com/user-attachments/files/24969376/WhatsApp-Ptt-2026-01-28-at-5.26.03-PM.mp3)
   
-- **Relevant excerpts (audio):** [Relevant-parts-interview.mp3]()
+- **Relevant excerpts (audio):** [Relevant-parts-interview.mp3](https://github.com/user-attachments/files/24976583/WhatsApp-Ptt-2026-01-28-at-5.26.03-PM.1.1.mp3cut.net.mp3)
 
 - **Full interview transcript (document):** [Interview_transcript.pdf](https://github.com/user-attachments/files/24969248/WhatsApp.Ptt.2026-01-28.at.5.26.03.PM.1.pdf)
 
