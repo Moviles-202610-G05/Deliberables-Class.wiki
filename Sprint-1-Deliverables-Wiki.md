@@ -12,6 +12,11 @@ This wiki serves as a centralized repository for all deliverables produced durin
 
 ---
 
+### Week 3
+- **MS3**  
+  → Brainstorming process, Problem descriptions and the decision, Solution description, Empathy Map, Personas, [Go to MS3](MS3)
+
+---
 ## Team Members
 - **Frank Worman Garcia Eslava**  
   Student ID: **201912534**
