@@ -1,8 +1,10 @@
 ### Brainstorming process
 
-### Problem descriptions and the decisio
+![Brainstorm](https://github.com/user-attachments/assets/18ddb648-d88a-4972-9e7f-3428b68e062d)
+[Brainstorm](https://github.com/user-attachments/assets/18ddb648-d88a-4972-9e7f-3428b68e062d)
 
-### Solution description
+
+### Problem descriptions and the decision
 
 ### Empathy maps
 ## Miguel Castillo
@@ -10,3 +12,6 @@
 [Empathy map Miguel Castillo](https://github.com/user-attachments/assets/33225893-e945-43a3-858e-f1afaef87525)
 
 ### Personas
+
+### Solution description
+
