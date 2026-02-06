@@ -14,6 +14,11 @@
 
 ### Sebastián Palma
 
+### Frank Garcia
+![Empathy map Template_2026-02-06_02-28-00](https://github.com/user-attachments/files/25116711/Empathy.map.Template_2026-02-06_02-28-00.pdf)
+[Empathy map Frank](https://github.com/user-attachments/files/25116711/Empathy.map.Template_2026-02-06_02-28-00.pdf)
+
+
 
 ## Personas
 
