@@ -25,6 +25,10 @@ The smart features are:
 ![Empathy map Template_2026-02-06_02-28-00](https://github.com/user-attachments/assets/00a177d2-5ca5-4608-871b-35d53ab160e1)
 [Empathy map Frank](https://github.com/user-attachments/files/25116711/Empathy.map.Template_2026-02-06_02-28-00.pdf)
 
+### Juan Ardila
+
+![Empathy map Template_2026-02-06_15-04-45](https://github.com/user-attachments/assets/7394dd7e-dcc9-44e0-bf8a-8f67445c8f4f)
+![Empathy map Template_2026-02-06_15-04-45](https://github.com/user-attachments/assets/7394dd7e-dcc9-44e0-bf8a-8f67445c8f4f)
 
 
 ## Personas
