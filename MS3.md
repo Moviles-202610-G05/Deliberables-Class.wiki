@@ -25,5 +25,8 @@
 
 ## Personas
 
+![Persona_map](https://github.com/user-attachments/assets/cfbf67e1-0ff5-49f4-9463-0dfabb40322e)
+[Persona map](https://github.com/user-attachments/assets/cfbf67e1-0ff5-49f4-9463-0dfabb40322e)
+
 ## Solution description
 
