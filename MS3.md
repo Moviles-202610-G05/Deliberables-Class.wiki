@@ -1,5 +1,9 @@
 ## Brainstorming process
 
+For the brainstorming process, we created a board in Miro where all group members had access. Initially, each person wrote down their ideas independently, without discussing them with others. After everyone had added their ideas, we reviewed them as a group and discussed whether each one qualified as a smart feature. Once we reached an agreement, we presented our ideas to the professor and received feedback. Based on this feedback, we consolidated the final smart features.
+
+The smart features are:
+
 ![Brainstorm](https://github.com/user-attachments/assets/18ddb648-d88a-4972-9e7f-3428b68e062d)
 [Brainstorm](https://github.com/user-attachments/assets/18ddb648-d88a-4972-9e7f-3428b68e062d)
 
