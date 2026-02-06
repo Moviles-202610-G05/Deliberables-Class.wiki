@@ -13,6 +13,9 @@
 [Empathy map Miguel Castillo](https://github.com/user-attachments/assets/33225893-e945-43a3-858e-f1afaef87525)
 
 ### Sebastián Palma
+![Empathy map](https://github.com/user-attachments/assets/4a992c0f-33bf-4b6a-8326-992d3c9891d4)
+[Empathy map Sebastian Palma](https://github.com/user-attachments/assets/4a992c0f-33bf-4b6a-8326-992d3c9891d4)
+
 
 ### Frank Garcia
 ![Empathy map Template_2026-02-06_02-28-00](https://github.com/user-attachments/assets/00a177d2-5ca5-4608-871b-35d53ab160e1)
