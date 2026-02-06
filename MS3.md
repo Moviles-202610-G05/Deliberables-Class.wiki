@@ -28,7 +28,6 @@ The smart features are:
 ### Juan Ardila
 
 ![Empathy map Template_2026-02-06_15-04-45](https://github.com/user-attachments/assets/7394dd7e-dcc9-44e0-bf8a-8f67445c8f4f)
-![Empathy map Template_2026-02-06_15-04-45](https://github.com/user-attachments/assets/7394dd7e-dcc9-44e0-bf8a-8f67445c8f4f)
 
 
 ## Personas
