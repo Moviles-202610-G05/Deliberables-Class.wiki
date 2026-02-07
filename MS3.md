@@ -10,6 +10,8 @@ The smart features are:
 
 ## Problem descriptions and the decision
 
+Many Uniandes students struggle to decide what and where to eat on campus. The decision is not only about preferences, but also about time constraints, availability, and health considerations (e.g., calories, dietary restrictions). Additionally, students often do not know which dishes are available at each restaurant before arriving, which leads to wasted time and frustration.
+
 ## Empathy maps
 
 ### Miguel Castillo
@@ -44,3 +46,16 @@ Persona 2
 
 ## Solution description
 
+Our solution is an application that helps Uniandes students choose what to eat and where to eat on campus by making the gastronomic offer visible and easy to compare.
+
+In a general way, the app would:
+
+1. Show the restaurants/food places available on campus
+
+1. Display dishes and menus (when available), so students do not need to physically go to check
+
+1. Allow users to filter options (e.g., dietary preferences and calories, if provided)
+
+1. Support faster decision-making through recommendations or suggested options based on user needs (e.g., “fast option”, “healthier option”, “closest option”)
+
+The goal is to reduce uncertainty and time wasted, while supporting healthier and more informed choices.
