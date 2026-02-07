@@ -32,8 +32,15 @@ The smart features are:
 
 ## Personas
 
+Persona 1
+
 ![Persona_map](https://github.com/user-attachments/assets/cfbf67e1-0ff5-49f4-9463-0dfabb40322e)
 [Persona map](https://github.com/user-attachments/assets/cfbf67e1-0ff5-49f4-9463-0dfabb40322e)
+
+Persona 2
+
+![Emphaty2](https://github.com/user-attachments/assets/9fb7a773-2fe6-4b33-91d4-2d120cb09c92)
+
 
 ## Solution description
 
