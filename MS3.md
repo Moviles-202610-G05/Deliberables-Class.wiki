@@ -50,6 +50,8 @@ Our solution is an application that helps Uniandes students choose what to eat a
 
 In a general way, the app would:
 
+1.allows the users to post there favorite food, to show their friends what they are eating and presume there food.
+
 1. Show the restaurants/food places available on campus
 
 1. Display dishes and menus (when available), so students do not need to physically go to check
