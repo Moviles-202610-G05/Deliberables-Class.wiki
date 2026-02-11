@@ -16,7 +16,7 @@
 
 This will leat us know if crating a profile in the app us a restaurant is easy and doesn't take much time 
 
-* How many fotos do the users take to be analised by the AI that tels how many caloris the food have?
+* How many fotos does the users take to be analised by the AI that tels how many caloris the food have?
 
 This question let us know if the feature of analysing how many calories the food have is being used or not.
 
