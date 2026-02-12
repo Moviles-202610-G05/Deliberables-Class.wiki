@@ -1,6 +1,6 @@
 **ISIS3510**
 
-This wiki serves as a centralized repository for all deliverables produced during the course, organized by **week ** for easy navigation.
+This wiki serves as a centralized repository for all deliverables produced during the course, organized by week for easy navigation.
 
 ---
 
