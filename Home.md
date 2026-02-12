@@ -8,13 +8,19 @@ This wiki serves as a centralized repository for all deliverables produced durin
 
 ### Week 2
 - **MS2**  
-  → Interviews, selected problems, and early analysis  [Go to MS2](MS2)
+  → Interviews, selected problems, and early analysis [Go to MS2](MS2)
 
 ---
 
 ### Week 3
 - **MS3**  
-  → Brainstorming process, Problem descriptions and the decision, Solution description, Empathy Map, Personas, [Go to MS3](MS3)
+  → Brainstorming process, Problem descriptions and the decision, Solution description, Empathy Map, Personas [Go to MS3](MS3)
+
+---
+
+### Week 4
+- **MS4**  
+  →  [Go to MS4](MS4)
 
 ---
 ## Team Members
