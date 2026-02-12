@@ -33,7 +33,7 @@ This will allow us to know if users find the offer attractive enough to save som
 
 * How many seconds a restaurant takes to create a good profile in the app?
 
-This will leat us know if crating a profile in the app us a restaurant is easy and doesn't take much time 
+This will let us know if creating a profile in the app us a restaurant is easy and doesn't take much time if it takes time we need to update the feature
 
 * How many fotos does the users take to be analised by the AI that tels how many caloris the food have?
 
@@ -41,7 +41,7 @@ This question let us know if the feature of analysing how many calories the food
 
 * How many times does the user clicks on the restaurants recommendations in the app?
 
-This question let us understand if the feature of the recommendation is being used and if is good implemented
+This question let us understand if the feature of the recomendating a restaurant is being used and if is good implemented.
 
 ### Type four
 
