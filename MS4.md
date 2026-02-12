@@ -45,7 +45,9 @@ This question let us understand if the feature of the recommendation is being us
 
 ### Type four
 
-* 
+* How many times does the user cliks on the first restaurant that apaires in the secction of restaurants? 
+
+This question let us understand if the first restaurant that appears in the section of restaurants is clik and if it is clik alot we could charge diferent restaurantes to appier there
 
 ### Type five
 
