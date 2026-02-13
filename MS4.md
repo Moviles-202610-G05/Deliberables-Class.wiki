@@ -44,9 +44,24 @@ This will allow us to measure application stability and identify the most proble
  
 ### Type 2 – Direct User Experience Improvement (4 questions)
 
+* How many restaurants are currently available that match the user's preferences?
 
+This will allow us to activate a notification that reduces decision time and helps users quickly choose where to eat.
+
+* Which restaurants does a user interact with most frequently each week, and during what times does this usually occur?
+
+This will allow us to send personalized notifications to users at the most relevant times instead of generic recommendations.
+
+* Where are the user's friends at their typical mealtimes?
+
+This will allow us to notify the user which restaurants their friends are eating at, making the app socially useful.
+
+* How many consecutive days does a user go without opening the app to search for restaurants?
+
+This will allow us to identify periods of inactivity and send a notification after a certain number of days with personalized recommendations.
 
 ### Type 3 – Features Analysis (6 questions)
+
 * What are the restaurant categoris that the users are searching more?
 
 This will allow us to know if the fiture of serching the categori is beeing used and wich categoris are the ones that the users are looking the most.  
