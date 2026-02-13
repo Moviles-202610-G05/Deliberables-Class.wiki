@@ -62,6 +62,35 @@ They follow what their group of first friends does or wander around exploring to
 
 An app designed for first-year students that asks for basic preferences such as budget and available time, and also displays a guided map with nearby options and recommendations within the restaurants.
 
+### PAS 5-Allergies & dietary safety (Angel)
+
+#### Problem
+
+Students with allergies, intolerances, or strict diets can’t reliably identify safe dishes on campus.
+
+#### Alternative
+
+Avoid campus food, bring meals from home, or guess and risk an allergic reaction.
+
+#### Solution
+
+An app that provides dish-level allergen and dietary metadata , filters (gluten-free, nut-free, vegan, etc.), and community-flagging from other students with allergies.
+
+### PAS 6-Budget choices (Angel)
+
+#### Problem
+
+Students often don’t know which options fit their limited budgets, hidden surcharges or combo pricing lead to unexpected cost.
+
+#### Alternative
+
+Choose safer and known restaurantes, try a new place but possibly more expensive option or skip eating on campus.
+
+#### Solution
+
+A university marketplace/service app that show clear price buckets and filterable “under X COP” options. Add student combo deals and price-comparison views so students find affordable meals and vendors can test price-sensitive promotions.
+
+
 ## Context Canvas
 
 ![ContextCanvas](https://github.com/user-attachments/assets/c84a38c3-f8cf-48cb-bc1c-a9872e9a8426)
