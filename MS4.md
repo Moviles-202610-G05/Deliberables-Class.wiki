@@ -1,4 +1,5 @@
 ## Problem Selected
+Among the various activities of the day, the most important is eating. During their academic day, the average student attends classes, does assignments, participates in activities, and so on, so they need to eat well to keep up. While some students have a schedule that allows them time for lunch, many others don't have an adequate window of time to eat. Added to this is the limited information they have about the food options on campus and in the surrounding area, making it difficult to decide what and where to eat. This decision also depends on personal preferences, food availability, and health considerations (dietary restrictions, allergies, calorie intake). All these issues lead to students becoming frustrated by not finding a place that suits them, arriving late to class because they took too long to eat lunch, or not enjoying their food because they chose a random place that didn't appeal to them.
 ## Proposed Solution
 ## Analytics persona
 ![AnalyticPersona](https://github.com/user-attachments/assets/2f1ebcac-3938-4a4e-a0f2-a09947d2603e)
