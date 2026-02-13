@@ -90,6 +90,34 @@ Choose safer and known restaurantes, try a new place but possibly more expensive
 
 A university marketplace/service app that show clear price buckets and filterable price options, student combo deals and price-comparison views so students find affordable meals and vendors can test price-sensitive promotions.
 
+### PAS 7 - Indecision(Miguel Castillo)
+
+#### Problem
+
+Students and profesors at Universidad de los Andes often do not know what to eat for breakfast, lunch or diner because there are to many options and they are indecisive.
+
+#### Alternative
+
+They think for several minuts what do they whant, and when they decide for a place they realize that choose they make was not a good option to make.
+
+#### Solution
+
+An app with the future to recommend restaurants based on what they like, the diet they have, the time of the day and if they are in a grup recomend base on comun likes of the grup.
+
+### PAS 8 - Lack of publicity (Miguel Castillo)
+
+#### Problem
+
+Restaurants near Universidad de los Andes often do not know how to advertise there products in a efficient way and expending alot of mony with out geting results.
+
+#### Alternative
+
+They give fliers to the people pasing bay, create a profile in google maps or depend on voice to voice recommendations
+
+#### Solution
+
+A social media especializada in showing food, promoting restaurants and letting the clients know all the gastronomi offers. This by having a specific space in the app where the different restaurants can be seen by the clients and another place where de users can post fotos of there food.
+
 
 ## Context Canvas
 
