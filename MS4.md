@@ -2,6 +2,37 @@
 ## Proposed Solution
 ## Analytics persona
 ## Problems-Alternative-Solutions
+
+### PAS 1-Tight Schedule Problem (Juan)
+
+#### Problem
+
+Students at Universidad de los Andes often have very short gaps between classes, leaving them with limited time to find food or materials.
+
+### Alternative
+
+Standing in a long line when you have class in 15 minutes is stressful. Students mention that if he sees a crowd, he has to abandon his preference just to make it to the Q or SD buildings on time, often settling for whatever is fastest rather than what he actually wants.
+
+### Solution
+
+A university marketplace/service app that provides real-time data on service speed or allows for quick bartering and exchanges nearby, ensuring students don't waste their precious breaks in line.
+
+
+### PAS 2-Intersemestral Drop offer (Juan)
+
+#### Problem
+
+During the inter-semester period, the campus food and service offer drops significantly as smaller, niche vendors close down.
+
+### Alternative
+
+This creates a monotony where students get tired of the same three available options every day for several weeks. Students eventually gives up on campus dining entirely during this time, preferring to bring food from home because the visual of closed shutters and lack of variety is discouraging.
+
+### Solution
+
+An integrated university marketplace app that stays active year-round, allowing students to trade, sell, or find alternative services from other students when official university vendors are closed.
+
+
 ## Context Canvas
 ## Business Questions
 
