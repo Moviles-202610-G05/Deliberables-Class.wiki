@@ -122,6 +122,7 @@ A social media especializada in showing food, promoting restaurants and letting 
 ## Context Canvas
 
 ![ContextCanvas](https://github.com/user-attachments/assets/c84a38c3-f8cf-48cb-bc1c-a9872e9a8426)
+[ContextCanvas](https://github.com/user-attachments/assets/c84a38c3-f8cf-48cb-bc1c-a9872e9a8426)
 
 
 ## Business Questions
