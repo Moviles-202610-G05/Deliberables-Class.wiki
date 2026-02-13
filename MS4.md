@@ -1,6 +1,8 @@
 ## Problem Selected
 ## Proposed Solution
 ## Analytics persona
+![AnalyticPersona](https://github.com/user-attachments/assets/2f1ebcac-3938-4a4e-a0f2-a09947d2603e)
+[AnalyticPersona](https://github.com/user-attachments/assets/2f1ebcac-3938-4a4e-a0f2-a09947d2603e)
 ## Problems-Alternative-Solutions
 
 ### PAS 1-Tight Schedule Problem (Juan)
