@@ -90,7 +90,7 @@ Choose safer and known restaurantes, try a new place but possibly more expensive
 
 A university marketplace/service app that show clear price buckets and filterable price options, student combo deals and price-comparison views so students find affordable meals and vendors can test price-sensitive promotions.
 
-### PAS 7 - Indecision(Miguel Castillo)
+### PAS 7 - Indecision(Miguel)
 
 #### Problem
 
@@ -104,7 +104,7 @@ They think for several minuts what do they whant, and when they decide for a pla
 
 An app with the future to recommend restaurants based on what they like, the diet they have, the time of the day and if they are in a grup recomend base on comun likes of the grup.
 
-### PAS 8 - Lack of publicity (Miguel Castillo)
+### PAS 8 - Lack of publicity (Miguel)
 
 #### Problem
 
