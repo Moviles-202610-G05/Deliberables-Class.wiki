@@ -32,6 +32,33 @@ This creates a monotony where students get tired of the same three available opt
 
 An integrated university marketplace app that stays active year-round, allowing students to trade, sell, or find alternative services from other students when official university vendors are closed.
 
+### PAS 3 - Discovering Options (Sebastian)
+
+#### Problem
+
+Students want to compare different food options near the university, but the information is scattered and difficult to trust, so they always end up choosing the same place.
+
+#### Alternative
+
+They ask in WhatsApp groups, walk around looking, or check Instagram/Google Maps for each place separately.
+
+#### Solution
+
+A centralized app that aggregates campus restaurants with standardized profiles and allows users to search, filter, and compare all in one place.
+
+### PAS 4 - First-Semester Students (Sebastian)
+
+#### Problem
+
+New students are unfamiliar with the restaurants in and around the university, so deciding where to eat becomes stressful and time-consuming, especially in the first few weeks.
+
+#### Alternative
+
+They follow what their group of first friends does or wander around exploring to see what they find, often ending up going to the most obvious or closest places without exploring options that fit their budget or preferences.
+
+#### Solution
+
+An app designed for first-year students that asks for basic preferences such as budget and available time, and also displays a guided map with nearby options and recommendations within the restaurants.
 
 ## Context Canvas
 ## Business Questions
