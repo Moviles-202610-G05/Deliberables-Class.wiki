@@ -5,13 +5,13 @@
 ## Context Canvas
 ## Business Questions
 
-### Type one
+### Type 1 – App’s Telemetry (1 questions)
 
-* How many unique users use the app every day?
+* What percentage of sessions experience an application crash, and on which screen does this occur most frequently?
 
-This will allow us to know if university students or professors are using our solution and if restaurants are gaining visibility thanks to the app.
+This will allow us to measure application stability and identify the most problematic parts of the product in order to prioritize solutions that directly improve the user experience.
  
-### Type two
+### Type 2 – Direct User Experience Improvement (4 questions)
 
 * What percentage of users who open the app perform at least one search or select a category during their first session?
 
@@ -29,7 +29,7 @@ This will reveal whether users are exploring and comparing different restaurant 
 
 This will allow us to know if users find the offer attractive enough to save some restaurants to view in future sessions. 
 
-### Type tree
+### Type 3 – Features Analysis (3 questions)
 
 * How many seconds a restaurant takes to create a good profile in the app?
 
@@ -43,13 +43,13 @@ This question let us know if the feature of analysing how many calories the food
 
 This question let us understand if the feature of the recomendating a restaurant is being used and if is good implemented.
 
-### Type four
+### Type 4 – Benefits from Data (1 questions)
 
 * How many times does the user cliks on the first restaurant that apaires in the secction of restaurants? 
 
 This question let us understand if the first restaurant that appears in the section of restaurants is clik and if it is clik alot we could charge diferent restaurantes to appier there
 
-### Type five
+### Type 5 – * (1 questions)
 
 * How much time does the users stay in the home page?
 
