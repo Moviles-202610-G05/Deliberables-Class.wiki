@@ -63,6 +63,10 @@ They follow what their group of first friends does or wander around exploring to
 An app designed for first-year students that asks for basic preferences such as budget and available time, and also displays a guided map with nearby options and recommendations within the restaurants.
 
 ## Context Canvas
+
+![ContextCanvas](https://github.com/user-attachments/assets/c84a38c3-f8cf-48cb-bc1c-a9872e9a8426)
+
+
 ## Business Questions
 
 ### Type 1 – App’s Telemetry (1 questions)
