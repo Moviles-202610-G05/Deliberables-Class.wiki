@@ -183,19 +183,7 @@ This will allow us to notify the user which restaurants their friends are eating
 
 This will allow us to identify periods of inactivity and send a notification after a certain number of days with personalized recommendations.
 
-### Type 3 – Features Analysis (6 questions)
-
-* What are the restaurant categoris that the users are searching more?
-
-This will allow us to know if the fiture of serching the categori is beeing used and wich categoris are the ones that the users are looking the most.  
-
-* What is the click-through rate for recommended restaurants compared to non-recommended ones?
-
-This will allow us to know whether the recommendation feature adds value for users or whether they ignore it, which could indicate poor suggestions from the algorithm.
-
-* What is the average number of restaurant profiles viewed per session, and what percentage of sessions view at least three different restaurants?
-
-This will reveal whether users are exploring and comparing different restaurant options, which is key to helping them discover new places and diversify their choices.
+### Type 3 – Features Analysis (3 questions)
 
 * What percentage of users who open a restaurant profile click “Save” for at least one restaurant during that session?
 
@@ -209,6 +197,19 @@ This will let us know if creating a profile in the app as a restaurant is easy a
 
 This question let us know if the feature of analysing how many calories the food have is being used or not.
 
+#### Additional questions Type 3 (3 questions)
+
+* What are the restaurant categoris that the users are searching more?
+
+This will allow us to know if the fiture of serching the categori is beeing used and wich categoris are the ones that the users are looking the most.  
+
+* What is the click-through rate for recommended restaurants compared to non-recommended ones?
+
+This will allow us to know whether the recommendation feature adds value for users or whether they ignore it, which could indicate poor suggestions from the algorithm.
+
+* What is the average number of restaurant profiles viewed per session, and what percentage of sessions view at least three different restaurants?
+
+This will reveal whether users are exploring and comparing different restaurant options, which is key to helping them discover new places and diversify their choices.
 
 ### Type 4 – Benefits from Data (1 questions)
 
