@@ -123,6 +123,33 @@ They give fliers to the people pasing bay, create a profile in google maps or de
 
 A social media especializada in showing food, promoting restaurants and letting the clients know all the gastronomi offers. This by having a specific space in the app where the different restaurants can be seen by the clients and another place where de users can post fotos of there food.
 
+### PAS 9 - Menu Uncertainty Before Arriving (Frank)
+
+#### Problem
+
+Students often do not know what dishes are available at a restaurant until they physically arrive.
+
+#### Alternative
+
+They walk to a place only to discover that the dish they wanted is sold out, unavailable that day, or does not fit their dietary preferences. This wastes time and increases frustration, especially when they have limited breaks.
+
+#### Solution
+
+The app displays updated menus and dish availability in real time, allowing students to check options before walking there and make confident decisions without unnecessary movement.
+
+### PAS 10 - Calorie Awareness (Frank)
+
+#### Problem 
+
+Students who want to maintain a healthy diet do not have access to clear calorie or nutritional information for most campus meals.
+
+#### Alternative
+
+They either guess the nutritional value of their food or avoid campus options entirely because they cannot accurately track their intake.
+
+#### Solution
+
+The app includes a feature that estimates calorie intake through photo analysis and displays nutritional information when available, helping students make informed and healthier food decisions.
 
 ## Context Canvas
 
