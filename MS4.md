@@ -197,7 +197,7 @@ This will let us know if creating a profile in the app as a restaurant is easy a
 
 This question let us know if the feature of analysing how many calories the food have is being used or not.
 
-#### Additional questions Type 3 (3 questions)
+#### Additional questions Type 3 (These are additional questions for future submissions; they will not be used in the VD Map.)
 
 * What are the restaurant categoris that the users are searching more?
 
