@@ -225,4 +225,6 @@ This question help us to understand if the disposition of the home page is well 
 
 ## VD Map
 
+![Diagrama en blanco](https://github.com/user-attachments/assets/4e69bf35-12d9-4247-8360-6f7ea49a354d)
+
 
