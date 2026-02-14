@@ -224,3 +224,5 @@ This question let us understand if the first restaurant that appears in the sect
 This question help us to understand if the disposition of the home page is well accepted by the users and if is good acepted we could add publicity in this space.
 
 ## VD Map
+
+
