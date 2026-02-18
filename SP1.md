@@ -200,10 +200,11 @@ The app includes a feature that estimates calorie intake through photo analysis 
 
 ### Prospective Persona 1
 ![Persona_map](https://github.com/user-attachments/assets/cfbf67e1-0ff5-49f4-9463-0dfabb40322e)  
-[Persona map](https://github.com/user-attachments/assets/cfbf67e1-0ff5-49f4-9463-0dfabb40322e)
+[Persona map 1](https://github.com/user-attachments/assets/cfbf67e1-0ff5-49f4-9463-0dfabb40322e)
 
 ### Prospective Persona 2
 ![Emphaty2](https://github.com/user-attachments/assets/9fb7a773-2fe6-4b33-91d4-2d120cb09c92)
+[Persona map 2](https://github.com/user-attachments/assets/9fb7a773-2fe6-4b33-91d4-2d120cb09c92)
 
 ---
 
@@ -211,9 +212,11 @@ The app includes a feature that estimates calorie intake through photo analysis 
 
 ### Miguel Castillo
 ![Empathy map Miguel Castillo](https://github.com/user-attachments/assets/33225893-e945-43a3-858e-f1afaef87525)
+[Empathy map Miguel](https://github.com/user-attachments/assets/33225893-e945-43a3-858e-f1afaef87525)
 
 ### Sebastián Palma
 ![Empathy map Sebastian Palma](https://github.com/user-attachments/assets/4a992c0f-33bf-4b6a-8326-992d3c9891d4)
+[Empathy map Sebastian](https://github.com/user-attachments/assets/4a992c0f-33bf-4b6a-8326-992d3c9891d4)
 
 ### Frank Garcia
 ![Empathy map Frank](https://github.com/user-attachments/assets/00a177d2-5ca5-4608-871b-35d53ab160e1)  
@@ -221,7 +224,7 @@ The app includes a feature that estimates calorie intake through photo analysis 
 
 ### Juan Ardila
 ![Empathy map Juan Ardila](https://github.com/user-attachments/assets/7394dd7e-dcc9-44e0-bf8a-8f67445c8f4f)
-
+[Empathy map Juan](https://github.com/user-attachments/assets/7394dd7e-dcc9-44e0-bf8a-8f67445c8f4f)
 ### Angel Restrepo
 ![Empathy map Angel](https://github.com/user-attachments/assets/ecacd0ef-9269-4ae3-8486-b3b2b90426db)  
 [Empathy map Angel (PDF)](https://github.com/user-attachments/files/25141785/Empathy.map.5_2026-02-07_03-31-05.pdf)
