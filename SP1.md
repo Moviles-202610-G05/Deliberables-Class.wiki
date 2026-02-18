@@ -66,7 +66,7 @@ A hybrid revenue model that preserves user trust:
 
 ---
 
-## 5) PAS (Problems–Agitate–Solutions)
+## 5) PAS (Problems–Alternative–Solutions)
 
 ### PAS 1-Tight Schedule Problem (Juan)
 
