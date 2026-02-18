@@ -228,3 +228,79 @@ The app includes a feature that estimates calorie intake through photo analysis 
 ### Angel Restrepo
 ![Empathy map Angel](https://github.com/user-attachments/assets/ecacd0ef-9269-4ae3-8486-b3b2b90426db)  
 [Empathy map Angel (PDF)](https://github.com/user-attachments/files/25141785/Empathy.map.5_2026-02-07_03-31-05.pdf)
+
+## Business Questions
+
+### Type 1 – App’s Telemetry (2 questions)
+
+* What percentage of sessions experience an application crash, and on which screen does this occur most frequently?
+
+This will allow us to measure application stability and identify the most problematic parts of the product in order to prioritize solutions that directly improve the user experience.
+ 
+
+* What type of crashes are more common that happen to the users?
+
+This will allow to understand the diferent type of crashes that happened in our aplication and we can use this information to solve diferent problems and understand what is de most comun type of crash and solved them.
+
+### Type 2 – Direct User Experience Improvement (4 questions)
+
+* How many restaurants are currently available that match the user's preferences?
+
+This will allow us to activate a notification that reduces decision time and helps users quickly choose where to eat.
+
+* Which restaurants does a user interact with most frequently each week, and during what times does this usually occur?
+
+This will allow us to send personalized notifications to users at the most relevant times instead of generic recommendations.
+
+* Where are the user's friends at their typical mealtimes?
+
+This will allow us to notify the user which restaurants their friends are eating at, making the app socially useful.
+
+* How many consecutive days does a user go without opening the app to search for restaurants?
+
+This will allow us to identify periods of inactivity and send a notification after a certain number of days with personalized recommendations.
+
+### Type 3 – Features Analysis (4 questions)
+
+* What percentage of users who open a restaurant profile click “Save” for at least one restaurant during that session?
+
+This will allow us to know if users find the offer attractive enough to save some restaurants to view in future sessions. 
+
+* How many seconds a restaurant takes to create a good profile in the app?
+
+This will let us know if creating a profile in the app as a restaurant is easy and doesn't take much time if it takes time we need to update the feature
+
+* How many fotos does the users take to be analised by the AI that tels how many caloris the food have?
+
+This question let us know if the feature of analysing how many calories the food have is being used or not.
+
+* What are the restaurant categoris that the users are searching more?
+
+This will allow us to know if the fiture of serching the categori is beeing used and wich categoris are the ones that the users are looking the most.  
+
+#### Additional questions Type 3 (Tow are additional questions for future submissions; they will not be used in the VD Map.)
+
+* What is the click-through rate for recommended restaurants compared to non-recommended ones?
+
+This will allow us to know whether the recommendation feature adds value for users or whether they ignore it, which could indicate poor suggestions from the algorithm.
+
+* What is the average number of restaurant profiles viewed per session, and what percentage of sessions view at least three different restaurants?
+
+This will reveal whether users are exploring and comparing different restaurant options, which is key to helping them discover new places and diversify their choices.
+
+### Type 4 – Benefits from Data (2 questions)
+
+* How many times does the user cliks on the first restaurant that appears in the secction of restaurants? 
+
+This question let us understand if the first restaurant that appears in the section of restaurants is clik and if it is clik alot we could charge diferent restaurantes to appier there
+
+### Type 5 – * (2 questions)
+
+* How much time does the users stay in the home page?
+
+This question help us to understand if the disposition of the home page is well accepted by the users and if is good acepted we could add publicity in this space.
+
+## VD Map
+
+![Diagrama en blanco](https://github.com/user-attachments/assets/c34cce1e-e097-450a-b19b-498f8febf05d)
+[VD Map](https://github.com/user-attachments/assets/c34cce1e-e097-450a-b19b-498f8febf05d)
