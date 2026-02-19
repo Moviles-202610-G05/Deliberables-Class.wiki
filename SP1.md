@@ -294,11 +294,19 @@ This will reveal whether users are exploring and comparing different restaurant 
 
 This question let us understand if the first restaurant that appears in the section of restaurants is clik and if it is clik alot we could charge diferent restaurantes to appier there
 
+* What patterns of time and day of the week indicate when users are most likely to choose a restaurant?
+
+This question allows us to identify the best time to send recommendation notifications based on historical user data, while restaurants can pay us for the recommendations.
+
 ### Type 5 – * (2 questions)
 
 * How much time does the users stay in the home page?
 
 This question help us to understand if the disposition of the home page is well accepted by the users and if is good acepted we could add publicity in this space.
+
+* Which recommendation message works best for each user to increase clicks based on their context?
+
+This question allows us to improve the notifications we send using user data.
 
 ## VD Map
 
