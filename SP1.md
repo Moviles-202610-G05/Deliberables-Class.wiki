@@ -229,7 +229,7 @@ The app includes a feature that estimates calorie intake through photo analysis 
 ![Empathy map Angel](https://github.com/user-attachments/assets/ecacd0ef-9269-4ae3-8486-b3b2b90426db)  
 [Empathy map Angel (PDF)](https://github.com/user-attachments/files/25141785/Empathy.map.5_2026-02-07_03-31-05.pdf)
 
-## Business Questions
+## 9) Business Questions
 
 ### Type 1 – App’s Telemetry (2 questions)
 
@@ -308,12 +308,12 @@ This question help us to understand if the disposition of the home page is well 
 
 This question allows us to improve the notifications we send using user data.
 
-## VD Map
+## 10) VD Map
 
 ![Diagrama en blanco](https://github.com/user-attachments/assets/c34cce1e-e097-450a-b19b-498f8febf05d)
 [VD Map](https://github.com/user-attachments/assets/c34cce1e-e097-450a-b19b-498f8febf05d)
 
-## Functional scenarios
+## 11) Functional scenarios
 
 Number | Persona action | System reaction | Context 
 -- | -- | -- | -- |
@@ -328,7 +328,7 @@ Number | Persona action | System reaction | Context
 9 | | | | 
 10 | | | | 
 
-## Quality scenarios
+## 12) Quality scenarios
 
 Number | Scenario | Quality Attribute | App Status & Context | Change in Context (Stimulus) | System Reaction (Response)
 -- | -- | -- | -- | -- | --
