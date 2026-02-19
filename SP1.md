@@ -312,3 +312,11 @@ This question allows us to improve the notifications we send using user data.
 
 ![Diagrama en blanco](https://github.com/user-attachments/assets/c34cce1e-e097-450a-b19b-498f8febf05d)
 [VD Map](https://github.com/user-attachments/assets/c34cce1e-e097-450a-b19b-498f8febf05d)
+
+## Functional scenarios
+
+# | Number | Question | Purpose
+-- | -- | --
+ | | | | 
+
+## Quality scenarios
