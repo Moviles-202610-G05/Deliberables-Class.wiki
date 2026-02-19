@@ -315,8 +315,30 @@ This question allows us to improve the notifications we send using user data.
 
 ## Functional scenarios
 
-# | Number | Question | Purpose
+Number | Question | Purpose
 -- | -- | --
- | | | | 
+1 | Luis opens the app between classes, activates the filters "fast service," "healthier," and "near the RGD building." Then he visits three restaurants and saves one dish as a favorite. | The app displays options sorted by "fast service" and "near the RGD building," highlighting healthier alternatives. When he opens each restaurant, it shows the menu, and saving a dish adds it to his "Favorites." | Luis finishes class at 12:30 PM on a Monday and has a meeting at 1:00 PM, so he needs something quick for lunch that suits his healthy tastes. | 
+2 | Luisa opens the app in restaurant mode, updates the daily menu, and adds a new promotion to her restaurant. | The app updates the restaurant's profile in real time, displaying the new daily menu and promotion to all the students who like the restaurant. | Laura, on a Wednesday at 11:30 am, needs to update the information quickly before the lunch rush to avoid losing customers. | 
+3 | | | | 
+4 | | | | 
+5 | | | | 
+6 | | | | 
+7 | | | | 
+8 | | | | 
+9 | | | | 
+10 | | | | 
 
 ## Quality scenarios
+
+Number | Scenario | Quality Attribute | App Status & Context | Change in Context (Stimulus) | System Reaction (Response)
+-- | -- | -- | -- | -- | --
+1 | Secure Filters for Dietary Restrictions | Reliability | A user is looking for restaurants that meet their dietary restrictions (e.g., gluten-free). | The user reviews several restaurants where some dishes meet their restriction. | The app does not display restaurants that do not meet the filters and generates alerts if the user enters a restaurant that does not. 
+2 | Food Availability | Consistency | The user checks a restaurant's daily menu while walking towards it. | The restaurant updates the dish's status to "out of stock" or "unavailable." | The app reflects the change for users in less than 30 seconds and displays it in the user's menu. 
+3 | Quick Results with Filters | Performance | A user has limited time and wants to use filters to quickly choose a restaurant. | The user taps "view results." | The app displays results, some of which are initiated in less than 3 seconds, and loads restaurant details.
+4 | | | | | 
+5 | | | | | 
+6 | | | | | 
+7 | | | | | 
+8 | | | | | 
+9 | | | | | 
+10 | | | | | 
