@@ -315,7 +315,7 @@ This question allows us to improve the notifications we send using user data.
 
 ## Functional scenarios
 
-Number | Question | Purpose
+Number | Persona action | System reaction | Context 
 -- | -- | --
 1 | Luis opens the app between classes, activates the filters "fast service," "healthier," and "near the RGD building." Then he visits three restaurants and saves one dish as a favorite. | The app displays options sorted by "fast service" and "near the RGD building," highlighting healthier alternatives. When he opens each restaurant, it shows the menu, and saving a dish adds it to his "Favorites." | Luis finishes class at 12:30 PM on a Monday and has a meeting at 1:00 PM, so he needs something quick for lunch that suits his healthy tastes. | 
 2 | Luisa opens the app in restaurant mode, updates the daily menu, and adds a new promotion to her restaurant. | The app updates the restaurant's profile in real time, displaying the new daily menu and promotion to all the students who like the restaurant. | Laura, on a Wednesday at 11:30 am, needs to update the information quickly before the lunch rush to avoid losing customers. | 
