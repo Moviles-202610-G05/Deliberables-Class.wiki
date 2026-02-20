@@ -337,7 +337,7 @@ Number | Persona action | System reaction | Context
 2 |Luisa opens the app in restaurant mode, updates the daily menu, and adds a new promotion to her restaurant. |The app updates the restaurant's profile in real time, displaying the new daily menu and promotion to all the students who like the restaurant. |Laura, on a Wednesday at 11:30 am, needs to update the information quickly before the lunch rush to avoid losing customers. | 
 3 | Mateo opens the app and checks which restaurants his friends are currently visiting before choosing where to eat. | The app displays a real-time list of restaurants where his friends have checked in, highlights the most popular option among them, and allows Mateo to join or share his location. | Mateo finishes class at 12:20 PM and wants to eat with friends instead of alone, but he does not know where they are. |
 4 | Sofia takes a photo of her lunch to estimate calories before confirming her choice. | The app analyzes the image using the calorie estimation feature and displays an approximate calorie count along with a confidence indicator. | Sofia is tracking her daily calorie intake and wants to ensure the meal fits within her nutritional goal before eating. |
-5 | | | | 
+5 |Carlos liked alot how the food he will eat is looking, so he opens the app, go to the feed section take a picture of the food, label the restaurant and submits the information| The app creates a new post with the photo of the dish that Carlos provide, this post will be show to all the friends and folowers of Carlos, to the restaurant that was label and to different persons that are interested in this type of content.  | Carlos wants to presume what he will eat to his friends so all of them get jealous of what he's eating.| 
 6 | | | | 
 7 | | | | 
 8 | | | | 
@@ -353,7 +353,7 @@ Number | Scenario | Quality Attribute | App Status & Context | Change in Context
 3 | Quick Results with Filters | Performance | A user has limited time and wants to use filters to quickly choose a restaurant. | The user taps "view results." | The app displays results, some of which are initiated in less than 3 seconds, and loads restaurant details.
 4 | Protection of Personal Data | Security | The app stores user preferences such as dietary restrictions and favorite restaurants. | An unauthorized external entity attempts to access user data. | The system blocks unauthorized access, encrypts stored data, logs the attempt, and notifies administrators. |
 5 | Fairness in Sponsored Recommendations | Integrity | Restaurants can pay for sponsored visibility within the app. | A sponsored restaurant qualifies for top placement while organic recommendations are also available. | The app clearly labels sponsored results and ensures that organic ranking logic remains unaffected and transparent. |
-6 | | | | | 
+6 | Account security| Security  |All the diferent type of users have their one account with their personal information| One person tries to login in an account that is not there account with fake credentials | The app ask the user fore his credentials and us they do not coincide with the account the app do not let this person enter to the account and if he keeps teasing the app blocks de IP 
 7 | | | | | 
 8 | | | | | 
 9 | | | | | 
