@@ -334,8 +334,8 @@ Number | Persona action | System reaction | Context
 -- | -- | -- | -- |
 1 |Luis opens the app between classes, activates the filters "fast service," "healthier," and "near the RGD building." Then he visits three restaurants and saves one dish as a favorite. |The app displays options sorted by "fast service" and "near the RGD building," highlighting healthier alternatives. When he opens each restaurant, it shows the menu, and saving a dish adds it to his "Favorites."|Luis finishes class at 12:30 PM on a Monday and has a meeting at 1:00 PM, so he needs something quick for lunch that suits his healthy tastes. | 
 2 |Luisa opens the app in restaurant mode, updates the daily menu, and adds a new promotion to her restaurant. |The app updates the restaurant's profile in real time, displaying the new daily menu and promotion to all the students who like the restaurant. |Laura, on a Wednesday at 11:30 am, needs to update the information quickly before the lunch rush to avoid losing customers. | 
-3 | | | | 
-4 | | | | 
+3 | Mateo opens the app and checks which restaurants his friends are currently visiting before choosing where to eat. | The app displays a real-time list of restaurants where his friends have checked in, highlights the most popular option among them, and allows Mateo to join or share his location. | Mateo finishes class at 12:50 PM and wants to eat with friends instead of alone, but he does not know where they are. |
+4 | Sofia takes a photo of her lunch to estimate calories before confirming her choice. | The app analyzes the image using the calorie estimation feature and displays an approximate calorie count along with a confidence indicator. | Sofia is tracking her daily calorie intake and wants to ensure the meal fits within her nutritional goal before eating. |
 5 | | | | 
 6 | | | | 
 7 | | | | 
@@ -350,8 +350,8 @@ Number | Scenario | Quality Attribute | App Status & Context | Change in Context
 1 | Secure Filters for Dietary Restrictions | Reliability | A user is looking for restaurants that meet their dietary restrictions (e.g., gluten-free). | The user reviews several restaurants where some dishes meet their restriction. | The app does not display restaurants that do not meet the filters and generates alerts if the user enters a restaurant that does not. 
 2 | Food Availability | Consistency | The user checks a restaurant's daily menu while walking towards it. | The restaurant updates the dish's status to "out of stock" or "unavailable." | The app reflects the change for users in less than 30 seconds and displays it in the user's menu. 
 3 | Quick Results with Filters | Performance | A user has limited time and wants to use filters to quickly choose a restaurant. | The user taps "view results." | The app displays results, some of which are initiated in less than 3 seconds, and loads restaurant details.
-4 | | | | | 
-5 | | | | | 
+4 | Protection of Personal Data | Security | The app stores user preferences such as dietary restrictions and favorite restaurants. | An unauthorized external entity attempts to access user data. | The system blocks unauthorized access, encrypts stored data, logs the attempt, and notifies administrators. |
+5 | Fairness in Sponsored Recommendations | Integrity | Restaurants can pay for sponsored visibility within the app. | A sponsored restaurant qualifies for top placement while organic recommendations are also available. | The app clearly labels sponsored results and ensures that organic ranking logic remains unaffected and transparent. |
 6 | | | | | 
 7 | | | | | 
 8 | | | | | 
