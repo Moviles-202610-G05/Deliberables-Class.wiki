@@ -281,11 +281,11 @@ This will allow us to identify periods of inactivity and send a notification aft
 
 This will allow us to know if users find the offer attractive enough to save some restaurants to view in future sessions. 
 
-* How many seconds a restaurant takes to create a good profile in the app?
+* How many seconds a restaurant takes to create a profile with two dishes, their prices, two photos per dish and the location of the restaurant in the app?
 
 This will let us know if creating a profile in the app as a restaurant is easy and doesn't take much time if it takes time we need to update the feature
 
-* How many fotos does the users take to be analised by the AI that tels how many caloris the food have?
+* How many photos does the users take to be analised by the AI that tels how many caloris the food have?
 
 This question let us know if the feature of analysing how many calories the food have is being used or not.
 
@@ -324,10 +324,10 @@ This question help us to understand if the disposition of the home page is well 
 This question allows us to improve the notifications we send using user data.
 
 ## 10) VD Map
+![Diagrama en blanco (2)](https://github.com/user-attachments/assets/524654e8-e0d5-4b7b-96de-603b6dfa1a61)
 
-![Diagrama en blanco (1)](https://github.com/user-attachments/assets/d96b3c72-a5ed-4a86-a48e-3aaa1cc47a63)
 
-[VD Map](https://github.com/user-attachments/assets/d96b3c72-a5ed-4a86-a48e-3aaa1cc47a63)
+[VD Map](https://github.com/user-attachments/assets/524654e8-e0d5-4b7b-96de-603b6dfa1a61)
 
 ## 11) Functional scenarios
 
