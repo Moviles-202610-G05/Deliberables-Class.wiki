@@ -190,11 +190,11 @@ This will allow us to identify periods of inactivity and send a notification aft
 
 This will allow us to know if users find the offer attractive enough to save some restaurants to view in future sessions. 
 
-* How many seconds a restaurant takes to create a good profile in the app?
+* How many seconds a restaurant takes to create a profile with two dishes, their prices, two photos per dish and the location of the restaurant in the app?
 
 This will let us know if creating a profile in the app as a restaurant is easy and doesn't take much time if it takes time we need to update the feature
 
-* How many fotos does the users take to be analised by the AI that tels how many caloris the food have?
+* How many photos does the users take to be analised by the AI that tels how many caloris the food have?
 
 This question let us know if the feature of analysing how many calories the food have is being used or not.
 
@@ -226,6 +226,5 @@ This question help us to understand if the disposition of the home page is well 
 
 ## VD Map
 
-![Diagrama en blanco](https://github.com/user-attachments/assets/c34cce1e-e097-450a-b19b-498f8febf05d)
-[VD Map](https://github.com/user-attachments/assets/c34cce1e-e097-450a-b19b-498f8febf05d)
-
+![Diagrama en blanco (1)](https://github.com/user-attachments/assets/29123e08-2567-4741-a047-f13f2255fc22)
+[VD Map](https://github.com/user-attachments/assets/29123e08-2567-4741-a047-f13f2255fc22)
