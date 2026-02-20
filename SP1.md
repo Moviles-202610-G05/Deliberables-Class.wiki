@@ -325,8 +325,9 @@ This question allows us to improve the notifications we send using user data.
 
 ## 10) VD Map
 
-![Diagrama en blanco](https://github.com/user-attachments/assets/c34cce1e-e097-450a-b19b-498f8febf05d)
-[VD Map](https://github.com/user-attachments/assets/c34cce1e-e097-450a-b19b-498f8febf05d)
+![Diagrama en blanco (1)](https://github.com/user-attachments/assets/d96b3c72-a5ed-4a86-a48e-3aaa1cc47a63)
+
+[VD Map](https://github.com/user-attachments/assets/d96b3c72-a5ed-4a86-a48e-3aaa1cc47a63)
 
 ## 11) Functional scenarios
 
