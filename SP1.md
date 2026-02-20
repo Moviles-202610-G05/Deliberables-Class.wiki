@@ -6,30 +6,45 @@ This page consolidates the **selected problem**, **proposed solution**, and the 
 
 ## 1) Selected Problem
 
-Among the various daily activities, eating is one of the most important. During their academic day, students attend classes, complete assignments, participate in activities, and more—so they need to eat well to keep up.
+Among the various daily activities, eating is one of the most important. During their academic day, students attend classes, complete assignments, and participate in extracurricular activities, meaning they require high-quality nutrition to sustain their energy and cognitive performance. For many students, the university campus is their primary food environment for the majority of the week. Based on typical student behavior, an individual may eat on campus 4 to 5 days a week; over a standard 16-week academic semester, this accounts for 64 to 80 lunch decisions per term.
 
-While some students have enough time for lunch, many others do not have an adequate time window to eat. In addition, students have **limited and scattered information** about the food options on campus and nearby, which makes it hard to decide what and where to eat. This decision depends on personal preferences, food availability, and health considerations (dietary restrictions, allergies, calorie intake).
+While some students have enough time for lunch, many others do not have an adequate time window to eat. In addition, students face the following challenges:
+
+- Information Scarcity and Fragmentation: Students have limited and scattered information about the food options on campus and nearby. They often rely on word-of-mouth or legacy knowledge from family members/friends from higher semesters rather than centralized platforms. This makes it difficult to discover new options or take advantage of daily offers and discounts, leading to a repetitive diet.
+
+- The Time vs. Preference Conflict: The decision of where to eat is often dictated by the length of lines and the proximity to the next classroom rather than what the student actually wants to eat. When gaps between classes are small, students are forced to prioritize speed over quality or dietary preferences.
+
+- Geographical and Seasonal Constraints: Navigating a complex campus with specific geographical boundaries (such as steep inclines or distance between buildings) adds physical strain to the decision. Furthermore, during inter-semestral periods, the drastic reduction in available food stalls leaves students with a lack of variety, often forcing them to bring food from home to avoid gastronomic fatigue.
+
+- Nutritional and Experience Balance: Students strive to balance cravings (like fast food) with healthy options (like bowls or salads) to maintain their well-being. Without clear information on availability or a way to plan ahead, maintaining this balance becomes a source of mental load.
 
 These issues lead to students:
-- becoming frustrated when they cannot find a place that suits them,
-- arriving late to class because choosing and eating took too long,
-- not enjoying their meal because they chose randomly.
+
+- Frustration and Boredom: Becoming frustrated when they cannot find a place that suits their current dietary needs or repeating the same 2-3 restaurants until they lose interest in the food.
+
+- Academic Interference: Arriving late to class or being forced to eat during a lecture because the process of choosing, queuing, and eating took longer than anticipated.
+
+- Poor Decision Making: Not enjoying their meal because they were forced to choose randomly or based solely on the shortest line, leading to a diminished campus experience.
+
+According to Uniandes last statistical bulletin from 2024 (https://planeacion.uniandes.edu.co/images/BoletinEstadistico/Boletin_Estadistico_2024.pdf) , there were 14.494 undergraduate students. This population commonly deals the situations previously listed, which makes this problem concurrent on the academic comunity.
 
 ---
 
 ## 2) Proposed Solution
 
-We propose a mobile application that helps Uniandes students choose **what to eat and where to eat**, making the gastronomic offer **visible and easy to compare**.
+We propose a comprehensive mobile application designed specifically for the Uniandes community to streamline the decision-making process of what to eat and where to eat. By centralizing the university's fragmented gastronomic offer, the app makes diverse food options visible, searchable, and easy to compare in real-time.
 
-The application will:
-- Display restaurants and food establishments **on and around campus**.
-- Allow users to view **menus and dish availability** (when available), so students do not need to physically visit each place to check.
-- Provide filters based on preferences and dietary considerations (dietary restrictions, calories, allergies, vegetarian options).
-- Support faster decision-making through recommendations based on context and needs (e.g., **fast option**, **healthier option**, **closest option**) and the user profile.
-- Foster community by allowing users to add friends and share places they visit, favorite spots, photos of food, and favorite dishes.
-- Include a feature that estimates calories from a photo to support better dietary control.
+The application will feature:
 
-This solution aims to reduce the time students spend choosing their meals, reduce stress caused by uncertainty, and help students explore options aligned with their tastes, time, and health needs.
+- Real-Time Campus Gastronomic Map: A dynamic interface displaying all food establishments on and around campus. This includes not just permanent restaurants but also smaller stalls and hidden spots that students often overlook. The map will account for the university's specific geography (for example, proximity to the SD building vs. the ML or W buildings).
+- Digital Menus and Live Availability: Users can browse updated menus, prices, and dish availability without physically visiting the location. This prevents the frustration of arriving at a restaurant only to find a dish is sold out or the prices have changed.
+- Smart Contextual Filters: Beyond standard dietary restrictions (allergies, vegetarian, calorie intake), the app will offer Contextual Filters. For example, a student with only 15 minutes before their next class can filter for Fastest Options (based on average service time) or Shortest Lines to ensure they aren't late to their lecture.
+- Personalized Balance Recommendations: To help students avoid gastronomic fatigue, the app’s algorithm will suggest meals based on the user's recent history. If a student had a high-calorie meal yesterday, the app might suggest a Healthier Option or a fresh bowl today to help maintain the dietary balance mentioned by students in our research.
+- Social & Community Integration: Recognizing that students rarely eat alone, the app will allow users to add friends and share their locations. Features include Favorite Spots, user-generated photos of dishes, and the ability to see where friends are currently having lunch, fostering a more connected campus culture.
+- Seasonal & Promotional Updates: The app will solve the inter-semestral information gap by providing an updated list of which establishments remain active during breaks. It will also serve as a hub for daily offers and student discounts that are currently only visible on fragmented social media pages like Instagram.
+- AI-Powered Dietary Tools: To support health-conscious students, the app will include a feature to estimate calories from a photo, helping users keep a digital log of their nutritional intake throughout the 16-week semester.
+
+This solution aims to significantly reduce the cognitive load and time students spend choosing their meals. By replacing random choices with data-driven decisions, we reduce the stress of uncertainty, improve academic punctuality, and ensure that the 64 to 80 lunch decisions a student makes each semester are aligned with their personal tastes, time constraints, and health goals.
 
 ---
 
