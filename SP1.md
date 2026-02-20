@@ -341,8 +341,8 @@ Number | Persona action | System reaction | Context
 6 |Julian do not know what to eat for lonch, so he open the app go to the screen of serch and see the recomendate restaurants fore hem, selects one see the menu and like it then go to the location and reicuest the directions to get to the restaurant | The app shows the map, locating where the users is and where the restaurants is, after that it calculates what is the ultimate path to get to the restaurant and indicates the user how to get to the restaurant|Julian is a indecisive person how do not know what to eat and takes a lot of time to decide where to eat. | 
 7 |Ana has a severe nut allergy, sets her profile allergy filter to “no nuts,” then searches for a nearby lunch. |The app applies the allergy filter globally, hides dishes/menus containing nuts, shows a “verified allergen-free” badge for vendor-confirmed items, and offers a quick “contact vendor” button to confirm preparation. |Ana must avoid cross-contamination and needs to choose a safe meal between classes. | 
 8 |A vendor launches a limited-time “happy hour” discount for students between 3–5 PM and schedules it to start tomorrow. |The app schedules the promotion, automatically surfaces it in student feeds during the promo window, adjusts ranking rules to show the promo, and sends opt-in push notifications to students who follow the vendor. |Vendor wants to increase afternoon foot traffic after classes end. | 
-9 | | | | 
-10 | | | | 
+9 |Santiago filters for Open Now during the intersemestral period to see which niche stalls are actually operating. |The app cross-references the academic calendar with vendor-reported status, hiding closed stalls and highlighting those with Intersemestral Special Menus. | It is June (Summer break), and Santiago is tired of the same 3 big cafeterias; he wants to see if any small healthy bowl spots are open.| 
+10 | Santiago opens his Social Recommendations feed to see what his brothers/friends or Top Peers have recently rated highly. |The app displays a curated feed of Legacy Recommendations, showing top-rated spots by users the persona follows, including specific dish photos and value for money ratings. | Santiago is a first-year student who wants to trust the veteran knowledge of his alumni brothers/friends to avoid bad food experiences.| 
 
 ## 12) Quality scenarios
 
@@ -356,5 +356,14 @@ Number | Scenario | Quality Attribute | App Status & Context | Change in Context
 6 | Account security| Security  |All the diferent type of users have their one account with their personal information| One person tries to login in an account that is not there account with fake credentials | The app ask the user fore his credentials and us they do not coincide with the account the app do not let this person enter to the account and if he keeps teasing the app blocks de IP 
 7 |Peak-hour load handling |Performance |Lunchtime (12:00–13:30) with thousands of students querying and opening menus near popular buildings. |Search and filter load spikes as many users request results simultaneously. | Backend autoscaling and CDNs keep response times within SLA.(e.g., <3s for search results)
 8 |Calorie-estimation accuracy |Accuracy|User uploads a photo of a mixed plate (multiple dishes, overlap) for calorie estimation. |The image contains mixed foods, occlusion and ambiguous portion sizes. | The model returns an estimated calorie count with a confidence score and a short note recommending manual confirmation; it offers a quick UI to adjust portions or select dish components to refine the estimate.
-9 | | | | | 
-10 | | | | | 
+9 | Seasonal Service Status|Availability / Correctness | A user is on campus during the inter-semester period looking for open food stalls.| A vendor updates their status to Closed for Intersemestral or changes their operating hours.| The app immediately grays out the vendor, moves them to the bottom of the list, and provides a Nearby Alternatives suggestion to prevent user frustration.
+10 |Proximity-Based Filtering | Usability / Efficiency |A user has 15 minutes between classes and needs a restaurant near the SD or Q buildings. | The user selects the Near me or Near [Building Name] filter while walking. | The app calculates the user's GPS coordinates and sorts results by walking distance, displaying the estimated Time to Table in under 2 seconds.
+
+---
+
+## Ethics component
+
+https://www.youtube.com/watch?v=9u3EyOosvBQ
+
+
+
