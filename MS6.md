@@ -48,7 +48,27 @@ For the prototype, we selected Plus Jakarta Sans as the primary typography acros
 - Buttons (e.g., *View Menu*, *Update Profile*) use Medium/Bold to reinforce action hierarchy.
 
 This typography system supports fast scanning, clear hierarchy, and a consistent user experience throughout the application.
+
 ## (iii) Icons and Images
+
+### Icons 
+For the icons, we decided to make them simple and easy to understand so that anyone who sees them instinctively knows what each icon does. This makes it easier for users to navigate the application. For example, the heart icon is the universal symbol on social media for indicating that you like something, and the bell icon is another well-known icon associated with notifications. Similarly, the food icons represent them without any possibility of confusion, since the symbol for a pizza or a hamburger cannot be mistaken for any other food. The icons also follow the selected color palette to maintain brand consistency and visual hierarchy across the app.
+
+![Like and notifications](https://github.com/user-attachments/assets/40941cb2-3de4-4adf-b7f7-60ffb031e35f)
+
+Additionally, most of the icons in our app are accompanied by a short text that briefly describes them, further simplifying navigation. For instance, our main navigation bar displays icons that experienced social-media users can use easily, such as a magnifying glass to represent search, while someone new to social media can use the text labels for guidance. In general, the icons are designed to closely resemble what they represent, and the text is added to avoid any confusion.
+
+![Navigation bar](https://github.com/user-attachments/assets/519cf11b-2d64-42d7-a515-9630621d7960)
+
+### Images
+
+Images primarily feature food, which is the app’s main appeal. They represent dishes that potential users would eat and want to share with friends, and they can also show the actual items a restaurant is selling, helping users distinguish between user-posted photos and menu offerings. Images also indicate types of cuisine, since we will have filters for different food categories (e.g., Italian, Mexican, Indian).
+
+![Food](https://github.com/user-attachments/assets/4030449b-7a70-4970-9023-19531cf6f16b)
+
+Besides food, users can upload a profile picture to represent themselves, further emphasizing the social aspect of our app. This allows users to connect with one another by seeing other users’ faces, recognize friends, build trust, and make interactions feel more personal and engaging.
+
+![Profile](https://github.com/user-attachments/assets/77beb4b8-84cd-4b13-bd30-ac3b8fab673a)
 
 
 ## (iv) UI prototype and (v) Navigational Patterns
