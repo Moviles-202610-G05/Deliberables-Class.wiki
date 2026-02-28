@@ -48,9 +48,9 @@ For the prototype, we selected Plus Jakarta Sans as the primary typography acros
 - Buttons (e.g., *View Menu*, *Update Profile*) use Medium/Bold to reinforce action hierarchy.
 
 This typography system supports fast scanning, clear hierarchy, and a consistent user experience throughout the application.
-## (iii) icons and images
+## (iii) Icons and Images
 
 
-## (iv) UI prototype and (v) navigational patterns
+## (iv) UI prototype and (v) Navigational Patterns
 
 https://www.figma.com/design/XsJCBJHUZGuruvNWpQrVBg/Prototipo?node-id=204-1619&p=f&t=Hnsb6C0oR7M1uzio-0
