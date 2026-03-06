@@ -74,3 +74,6 @@ Besides food, users can upload a profile picture to represent themselves, furthe
 ## (iv) UI prototype and (v) Navigational Patterns
 
 https://www.figma.com/design/XsJCBJHUZGuruvNWpQrVBg/Prototipo?node-id=204-1619&p=f&t=Hnsb6C0oR7M1uzio-0
+
+# Implemented views
+
