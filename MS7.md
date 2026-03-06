@@ -84,3 +84,25 @@ Besides food, users can upload a profile picture to represent themselves, furthe
 https://www.figma.com/design/XsJCBJHUZGuruvNWpQrVBg/Prototipo?node-id=204-1619&p=f&t=Hnsb6C0oR7M1uzio-0
 
 # Implemented views
+
+## Login view
+
+<img width="254" height="529" alt="Login view" src="https://github.com/user-attachments/assets/a526ca74-6fab-4a6f-9f5d-002d62eb7249" />
+
+## Feed view
+
+<img width="254" height="529" alt="Feed screen" src="https://github.com/user-attachments/assets/a4dfac0e-f813-439e-8bbb-a17695f0c9f4" />
+
+## Restaurant search view
+
+<img width="254" height="529" alt="Search screen" src="https://github.com/user-attachments/assets/419b5165-2bfe-4477-ac64-95d279e936bd" />
+
+## User profile view
+
+<img width="254" height="529" alt="User sreen" src="https://github.com/user-attachments/assets/c2b0b7a0-58f8-41f2-9abc-3de7874fa87a" />
+
+## Nutrition Goals
+
+<img width="254" height="529" alt="Nutrition Goals view" src="https://github.com/user-attachments/assets/a50d92cf-08d3-4153-97ab-87f49743c70b" />
+
+
