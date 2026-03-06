@@ -1,6 +1,24 @@
 # Value proposition
 
+We propose a comprehensive mobile application designed specifically for the Uniandes community to streamline the decision-making process of what to eat and where to eat. By centralizing the university's fragmented gastronomic offer, the app makes diverse food options visible, searchable, and easy to compare in real-time.
+
+The application will feature:
+
+- Real-Time Campus Gastronomic Map: A dynamic interface displaying all food establishments on and around campus. This includes not just permanent restaurants but also smaller stalls and hidden spots that students often overlook. The map will account for the university's specific geography (for example, proximity to the SD building vs. the ML or W buildings).
+- Digital Menus and Live Availability: Users can browse updated menus, prices, and dish availability without physically visiting the location. This prevents the frustration of arriving at a restaurant only to find a dish is sold out or the prices have changed.
+- Smart Contextual Filters: Beyond standard dietary restrictions (allergies, vegetarian, calorie intake), the app will offer Contextual Filters. For example, a student with only 15 minutes before their next class can filter for Fastest Options (based on average service time) or Shortest Lines to ensure they aren't late to their lecture.
+- Personalized Balance Recommendations: To help students avoid gastronomic fatigue, the app’s algorithm will suggest meals based on the user's recent history. If a student had a high-calorie meal yesterday, the app might suggest a Healthier Option or a fresh bowl today to help maintain the dietary balance mentioned by students in our research.
+- Social & Community Integration: Recognizing that students rarely eat alone, the app will allow users to add friends and share their locations. Features include Favorite Spots, user-generated photos of dishes, and the ability to see where friends are currently having lunch, fostering a more connected campus culture.
+- Seasonal & Promotional Updates: The app will solve the inter-semestral information gap by providing an updated list of which establishments remain active during breaks. It will also serve as a hub for daily offers and student discounts that are currently only visible on fragmented social media pages like Instagram.
+- AI-Powered Dietary Tools: To support health-conscious students, the app will include a feature to estimate calories from a photo, helping users keep a digital log of their nutritional intake throughout the 16-week semester.
+
+This solution aims to significantly reduce the cognitive load and time students spend choosing their meals. By replacing random choices with data-driven decisions, we reduce the stress of uncertainty, improve academic punctuality, and ensure that the 64 to 80 lunch decisions a student makes each semester are aligned with their personal tastes, time constraints, and health goals.
+
 ## How do the smart features help me to generate value?
+
+1. Reduced cognitive load and decision time: Personalized recommendations based on history, preferences, budget, and schedules reduce the time students spend thinking about what to eat each day. 
+
+2. Support in health and wellness goals: Estimating calories per photo and displaying nutritional information helps students maintain a balance between indulgent and healthy meals throughout the semester.
 
 ## How do the CAS features help me to generate value?
 
