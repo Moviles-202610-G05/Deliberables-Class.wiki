@@ -16,9 +16,9 @@ This solution aims to significantly reduce the cognitive load and time students 
 
 ## How do the smart features help me to generate value?
 
-1. Reduced cognitive load and decision time: Personalized recommendations based on history, preferences, budget, and schedules reduce the time students spend thinking about what to eat each day. 
+* Reduced cognitive load and decision time: Personalized recommendations based on history, preferences, budget, and schedules reduce the time students spend thinking about what to eat each day. 
 
-2. Support in health and wellness goals: Estimating calories per photo and displaying nutritional information helps students maintain a balance between indulgent and healthy meals throughout the semester.
+* Support in health and wellness goals: Estimating calories per photo and displaying nutritional information helps students maintain a balance between indulgent and healthy meals throughout the semester.
 
 ## How do the CAS features help me to generate value?
 
