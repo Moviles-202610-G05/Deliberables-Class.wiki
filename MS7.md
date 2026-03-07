@@ -143,9 +143,9 @@ https://www.figma.com/design/XsJCBJHUZGuruvNWpQrVBg/Prototipo?node-id=204-1619&p
 
 ## User profile
 
-<img width="384" height="830" alt="image" src="https://github.com/user-attachments/assets/c10fb46c-d279-439c-999e-9cac9602d474" />
-<img width="388" height="848" alt="image" src="https://github.com/user-attachments/assets/59698460-9949-4eb3-b9a3-e98f39a6fdc5" />
-<img width="383" height="842" alt="image" src="https://github.com/user-attachments/assets/a67ca07b-f806-4f6e-8d61-82da9c6645e1" />
+<img width="384" height="840" alt="image" src="https://github.com/user-attachments/assets/c10fb46c-d279-439c-999e-9cac9602d474" />
+<img width="388" height="840" alt="image" src="https://github.com/user-attachments/assets/59698460-9949-4eb3-b9a3-e98f39a6fdc5" />
+<img width="383" height="840" alt="image" src="https://github.com/user-attachments/assets/a67ca07b-f806-4f6e-8d61-82da9c6645e1" />
 
 
 ## Nutrition Goals
