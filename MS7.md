@@ -22,6 +22,12 @@ This solution aims to significantly reduce the cognitive load and time students 
 
 ## How do the CAS features help me to generate value?
 
+* Suggestion depending on the hour: If it is 10 a.m., a notification will pop up telling the user that it is time for a coffee. If it is 1 p.m. and the user usually has lunch at that time, another notification recommending a restaurant nearby could pop up, telling the user that it is time to have lunch.
+
+* Telling where the friends are: If some friends are in a specific restaurant, the application can trigger a notification that tells the user where their friends are.
+
+
+
 # Important aspects of UI/UX
 
 ## (i) Colour palette and its rationale
@@ -101,11 +107,17 @@ Besides food, users can upload a profile picture to represent themselves, furthe
 
 https://www.figma.com/design/XsJCBJHUZGuruvNWpQrVBg/Prototipo?node-id=204-1619&p=f&t=Hnsb6C0oR7M1uzio-0
 
-# Implemented views
+# Implemented views Flutter (Miguel Castillo and Sebastian Palma)
 
 ## Login view
 
 <img width="254" height="529" alt="Login view" src="https://github.com/user-attachments/assets/a526ca74-6fab-4a6f-9f5d-002d62eb7249" />
+
+## Sign up
+<img width="386" height="864" alt="image" src="https://github.com/user-attachments/assets/c759df54-6e6e-46ea-a9e5-301383cc9547" />
+
+## Sign up Student
+
 
 ## Feed view
 
@@ -122,11 +134,5 @@ https://www.figma.com/design/XsJCBJHUZGuruvNWpQrVBg/Prototipo?node-id=204-1619&p
 ## Nutrition Goals
 
 <img width="254" height="529" alt="Nutrition Goals view" src="https://github.com/user-attachments/assets/a50d92cf-08d3-4153-97ab-87f49743c70b" />
-
-## Personal Info view 
-
-<img width="254" height="529" alt="image" src="https://github.com/user-attachments/assets/1f40d5ee-ef2a-4e89-a99e-7413ae458994" />
-
-
 
 
