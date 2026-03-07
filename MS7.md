@@ -121,8 +121,9 @@ https://www.figma.com/design/XsJCBJHUZGuruvNWpQrVBg/Prototipo?node-id=204-1619&p
 
 
 ## Sign up restaurants
-<img width="387" height="839" alt="image" src="https://github.com/user-attachments/assets/370ee798-531d-434e-837a-c37662e758f3" />
-<img width="383" height="853" alt="image" src="https://github.com/user-attachments/assets/64793158-4a6d-45b8-8fdb-2f06a5abb788" />
+<img width="381" height="846" alt="image" src="https://github.com/user-attachments/assets/feeaa665-7562-4143-a953-de6a494e737e" />
+
+<img width="383" height="846" alt="image" src="https://github.com/user-attachments/assets/64793158-4a6d-45b8-8fdb-2f06a5abb788" />
 
 ## Feed view
 
