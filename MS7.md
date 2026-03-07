@@ -123,4 +123,10 @@ https://www.figma.com/design/XsJCBJHUZGuruvNWpQrVBg/Prototipo?node-id=204-1619&p
 
 <img width="254" height="529" alt="Nutrition Goals view" src="https://github.com/user-attachments/assets/a50d92cf-08d3-4153-97ab-87f49743c70b" />
 
+## Personal Info view 
+
+<img width="254" height="529" alt="image" src="https://github.com/user-attachments/assets/1f40d5ee-ef2a-4e89-a99e-7413ae458994" />
+
+
+
 
