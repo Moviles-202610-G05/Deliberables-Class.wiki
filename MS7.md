@@ -107,48 +107,50 @@ Besides food, users can upload a profile picture to represent themselves, furthe
 
 https://www.figma.com/design/XsJCBJHUZGuruvNWpQrVBg/Prototipo?node-id=204-1619&p=f&t=Hnsb6C0oR7M1uzio-0
 
-# Implemented views Flutter (Miguel Castillo and Sebastian Palma)
+# Implemented views Flutter 
 
-## Login view
+## Flutter (Miguel Castillo and Sebastian Palma)
+
+### Login view
 <img width="386" height="865" alt="image" src="https://github.com/user-attachments/assets/797e9faf-62d4-44f5-91c3-fd46fce64b22" />
 
 
-## Sign up
+### Sign up
 <img width="386" height="864" alt="image" src="https://github.com/user-attachments/assets/c759df54-6e6e-46ea-a9e5-301383cc9547" />
 
-## Sign up Student
+### Sign up Student
 <img width="387" height="860" alt="image" src="https://github.com/user-attachments/assets/9991a553-38c8-4af6-8a6b-a4e532190b55" />
 
 
-## Sign up restaurants
+### Sign up restaurants
 <img width="381" height="846" alt="image" src="https://github.com/user-attachments/assets/feeaa665-7562-4143-a953-de6a494e737e" />
 
 <img width="383" height="846" alt="image" src="https://github.com/user-attachments/assets/64793158-4a6d-45b8-8fdb-2f06a5abb788" />
 
-## Feed view
+### Feed view
 
 <img width="381" height="843" alt="image" src="https://github.com/user-attachments/assets/20cf1e7c-c35d-423a-bc14-9e36f320e537" />
 
-## New Post
+### New Post
 
 <img width="382" height="887" alt="image" src="https://github.com/user-attachments/assets/c89522e4-18c4-4b49-ab31-3fa90a71cc7c" />
 
-## Restaurant search view
+### Restaurant search view
 
 <img width="382" height="865" alt="image" src="https://github.com/user-attachments/assets/01a9c29c-547c-440a-9c1f-80689f241ad2" />
 
-## Ditel restaurant 
+### Ditel restaurant 
 
 <img width="385" height="858" alt="image" src="https://github.com/user-attachments/assets/37c27674-c5b4-434f-9718-ad32cce7961b" />
 
-## User profile
+### User profile
 
 <img width="384" height="840" alt="image" src="https://github.com/user-attachments/assets/c10fb46c-d279-439c-999e-9cac9602d474" />
 <img width="388" height="840" alt="image" src="https://github.com/user-attachments/assets/59698460-9949-4eb3-b9a3-e98f39a6fdc5" />
 <img width="383" height="840" alt="image" src="https://github.com/user-attachments/assets/a67ca07b-f806-4f6e-8d61-82da9c6645e1" />
 
 
-## Nutrition Goals
+### Nutrition Goals
 
 <img width="386" height="869" alt="image" src="https://github.com/user-attachments/assets/13c78df6-35db-44a5-941e-6074269f80ff" />
 
