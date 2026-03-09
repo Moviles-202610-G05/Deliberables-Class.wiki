@@ -291,7 +291,7 @@ This question let us know if the feature of analysing how many calories the food
 
 * What are the restaurant categoris that the users are searching more?
 
-This will allow us to know if the fiture of serching the categori is beeing used and wich categoris are the ones that the users are looking the most.  
+This will allow us to know if the fiture of serching a categori is beeing used and wich categoris are the ones that the users are looking the most.  
 
 #### Additional questions Type 3 (Tow are additional questions for future submissions; they will not be used in the VD Map.)
 
