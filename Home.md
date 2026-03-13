@@ -30,6 +30,10 @@ This wiki serves as a centralized repository for all deliverables produced durin
 #### Week 6
 - **MS6**
   → [Go to MS6](MS6)
+- **MS7**
+  → [Go to MS7](MS7)
+- **MS8**
+  → [Go to SP2](SP2)
 
 ---
 ## Team Members
