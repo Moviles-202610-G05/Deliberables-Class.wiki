@@ -30,8 +30,10 @@ This wiki serves as a centralized repository for all deliverables produced durin
 #### Week 6
 - **MS6**
   → [Go to MS6](MS6)
+#### Week 7
 - **MS7**
   → [Go to MS7](MS7)
+#### Week 8
 - **Sprint 2 Deliverable**
   → [Go to Sprint 2 Page](SP2)
 
