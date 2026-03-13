@@ -22,7 +22,7 @@ This wiki serves as a centralized repository for all deliverables produced durin
 
 #### Week 5
 - **Sprint 1 Deliverable**
-  → [Sprint 1 Page](SP1)
+  → [Go to Sprint 1 Page](SP1)
 
 ---
 ### Sprint 2
@@ -32,8 +32,8 @@ This wiki serves as a centralized repository for all deliverables produced durin
   → [Go to MS6](MS6)
 - **MS7**
   → [Go to MS7](MS7)
-- **MS8**
-  → [Go to SP2](SP2)
+- **Sprint 2 Deliverable**
+  → [Go to Sprint 2 Page](SP2)
 
 ---
 ## Team Members
