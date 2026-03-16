@@ -10,3 +10,4 @@ For the data, we will use the Pipes and Filters architectural style, as this all
 ### Architectural Pattern
 #### MVP
 We will use the MVP Pattern because it allows for better organization of the code. Each component will have a specific role to fulfill: the Model will be in charge of the logic and data control, the View will handle the interface and receive user interactions, and the Presenter will communicate between these two parts. This approach enables code reuse, scalability, easy testing and maintainability.
+#### Design Patterns
