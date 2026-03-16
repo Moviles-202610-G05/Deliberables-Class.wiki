@@ -10,6 +10,18 @@ For the data, we will use the Pipes and Filters architectural style, as this all
 ### Architectural Pattern
 * #### MVP
 We will use the MVP Pattern because it allows for better organization of the code. Each component will have a specific role to fulfill: the Model will be in charge of the logic and data control, the View will handle the interface and receive user interactions, and the Presenter will communicate between these two parts. This approach enables code reuse, scalability, easy testing and maintainability.
+* #### Repository
+We will use Repositoryto conect the app with the data base. The becuace it centralizes data access logic, decouples business logic from persistence logic and ensures consistency. this will be in the MVP.
 ### Design Patterns
+* #### Singleton
+We will use the Singleton pattern for entities and the repositories that connect with the database. This will ensure consistency in all the operations we perform on the database and guarantee that the entities share the same format.
+* #### Facade
+We will use the Facade pattern to provide an easy way to interact with the GPS and other sensors in the application. This will make the app easier to use, as only the essential parts will be exposed. It ensures consistency because all API calls pass through the same point, and it promotes decoupling since the business logic does not depend directly on the APIs.
+* #### Adapter
+We will use the Adapter pattern to integrate external libraries and APIs with our application in a consistent way. This will make the app easier to maintain, since the adapter will translate incompatible interfaces into the format our system expects. It ensures consistency because all external calls are standardized through the adapter, and it promotes decoupling by allowing the business logic to remain independent of the specific details of APIs
+* #### Memento
+We will use the Memento pattern to capture and restore the state of our application when needed. This will make the app more reliable, as users can return to a previous state without losing progress. It ensures consistency because the saved states are managed in a controlled way, and it promotes decoupling since the business logic does not need to handle the details of state storage directly.
+
+
 
 
