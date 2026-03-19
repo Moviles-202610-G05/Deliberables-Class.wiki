@@ -1,6 +1,13 @@
 ## 1) Implemented Business Question
 ## 2) Implemented Functionalities
 ## 3) Pipeline
+
+![Pipeline](https://github.com/user-attachments/assets/0f427106-1037-4f7f-8bb2-9ecd44c2064d)
+
+[Pipeline](https://github.com/user-attachments/assets/0f427106-1037-4f7f-8bb2-9ecd44c2064d)
+
+Falta explicacion aqui (Ahorita la pongo)
+
 ## 4) Architect and Rationale
 ### Arcitectural Styel
 *  #### Event-Driven
