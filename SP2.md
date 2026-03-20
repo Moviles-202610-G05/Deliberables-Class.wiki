@@ -27,6 +27,9 @@ A synchronized bottom carousel displays restaurant information (name, distance, 
 ### 6. Proximity-Based Sorting
 Restaurants are automatically sorted based on their distance from the user, with real-time distance calculations.
 
+### 7. Profile Management
+A user account feature that allows individuals to view and update their personal information, such as name, contact details, and goals, ensuring their profile remains accurate and up to date.
+
 ## 3) Pipeline
 
 ![Pipeline](https://github.com/user-attachments/assets/0f427106-1037-4f7f-8bb2-9ecd44c2064d)
