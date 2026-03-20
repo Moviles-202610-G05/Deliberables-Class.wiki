@@ -19,6 +19,11 @@ The following business questions were implemented in this sprint:
 - **Justification:** This question helps evaluate user engagement with the home screen and determine whether its design and content are effective. If users spend very little time, it may indicate poor usability or lack of relevant content; if they spend too much time, it may suggest difficulty in finding options. This insight can guide UI improvements and potential monetization strategies such as ad placement.
 - **Implementation:** Two events are recorded in Firebase, one when the user enters the home screen and the other when the user leaves it. Each event includes a timestamp and user identifier. The time spent is calculated as the difference between these two events per session. The results are then aggregated to obtain metrics such as average time per session or per user and visualized in dashboards to analyze engagement patterns.
 
+### BQ4 Where are the user's friends at their typical mealtimes?
+- **Type:** Direct User Experience Improvement 
+- **Justification:** This question provides social context to the user by informing them of their friends’ dining locations. It enhances engagement by encouraging shared experiences, fostering community interaction, and potentially influencing restaurant choice. From a business perspective, it can also highlight popular venues and support targeted promotions.
+- **Implementation:** The system collects location or check-in data from registered friends and triggers a push notification Messaging. Each notification includes the restaurant’s name and relevant details, ensuring real-time delivery. Data is securely managed to respect privacy, while aggregated insights can be used to analyze social dining trends.
+
 ## 2) List of implemented features (IF)
 
 The following features were implemented during this sprint:
@@ -53,10 +58,13 @@ Intelligent functionality that uses AI to estimate food calories from photos tak
 A complete user authentication system implemented with Firebase Authentication. It allows for secure registration, login, and logout, while saving the user's authentication state.
 
 ### 10. Conection with data base (External Services)
-We conected all the information to Frebase to have persistency and we have the same database the aplicactions.
+Some of the application data is connected to Firebase to ensure persistence and synchronization across platforms. By using a centralized database, both applications share the same information in real time, guaranteeing consistency, reliability, and secure data management.
 
-### 11. Camera Sensor-Based Functionality)
+### 11. Registration restaurants (Sensor-Based Functionality)
+The device’s camera is used during restaurant registration to capture authentic photos of the establishment, its interior, and menu items. These images are securely stored and linked to the restaurant’s profile, ensuring credibility and enhancing the user experience with real visual content.
 
+### 12. Notification (Type 2 Business Question)
+The system sends notifications to inform users where their friends are having lunch. This feature enhances social interaction by keeping users updated in real time, fostering engagement and encouraging shared dining experiences.
 
 ## 3) Analytics pipeline (AP)
 
