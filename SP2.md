@@ -6,6 +6,12 @@ The following business questions were implemented in this sprint:
 - **Rationale:** This helps reduce decision time by showing users only relevant options based on their preferences (e.g., category filters such as burgers, pizza, etc.).  
 - **Implementation:** The map view dynamically updates restaurant markers and the bottom carousel based on selected filters, allowing real-time visualization of matching options.
 
+### BQ2 – How many photos does the users take to be analised by the AI that tels how many caloris the food have?
+
+- **Type:** Features Analysis
+- **Justification:** This question aims to measure the actual use of the AI-based calorie estimation functionality. Your answer will help determine if this smart feature is being used by users and if it is relevant to the overall application experience.
+- **Implementation:** Every time a user takes or uploads a photo to analyze a dish using the AI ​​functionality, the application logs an event in Firebase. These events are then stored in BigQuery and can be queried to count how many photos have been sent to the calorie analysis service during a specific period.
+
 ## 2) Implemented Functionalities
 The following features were implemented during this sprint:
 
