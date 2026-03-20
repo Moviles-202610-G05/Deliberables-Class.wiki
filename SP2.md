@@ -1,4 +1,5 @@
-## 1) Implemented Business Question
+## 1) Implemented Business questions (BQs)
+
 The following business questions were implemented in this sprint:
 
 ### BQ1 – How many restaurants are currently available that match the user's preferences?
@@ -12,7 +13,8 @@ The following business questions were implemented in this sprint:
 - **Justification:** This question aims to measure the actual use of the AI-based calorie estimation functionality. Your answer will help determine if this smart feature is being used by users and if it is relevant to the overall application experience.
 - **Implementation:** Every time a user takes or uploads a photo to analyze a dish using the AI ​​functionality, the application logs an event in Firebase. These events are then stored in BigQuery and can be queried to count how many photos have been sent to the calorie analysis service during a specific period.
 
-## 2) Implemented Functionalities
+## 2) List of implemented features (IF)
+
 The following features were implemented during this sprint:
 
 ### 1. Interactive Map View
@@ -39,7 +41,7 @@ A user account feature that allows individuals to view and update their personal
 ### 8. AI-Powered Calorie Estimation:
 Intelligent functionality that uses AI to estimate food calories from photos taken with the camera or gallery.
 
-## 3) Pipeline
+## 3) Analytics pipeline (AP)
 
 ![Pipeline](https://github.com/user-attachments/assets/0f427106-1037-4f7f-8bb2-9ecd44c2064d)
 
@@ -76,35 +78,44 @@ Looker Studio takes the stored data and transforms it into easy-to-interpret vis
 * Graphs can be displayed showing which filters are used most often, such as time, diet, or preferences.
 * It is possible to visualize the user's journey within the app, from the initial search to the final restaurant selection.
 
-## 4) Architect and Rationale
+## 4) Architectural Design (AD)
 
-### Arcitectural Styel
+### Architecture Styles
 
 *  #### Event-Driven
+
 The main architectural style we will use is Event-Driven, as it allows us to achieve smooth interaction since the application depends on gestures, clicks, and sensors. This enables the app to react in real time. In addition, we will have module decoupling, which makes scalability easier and provides a straightforward way to connect with external APIs. Finally, this approach ensures efficient resource management, as the system only reacts when an event occurs rather than running continuously.
 
 * #### Pipes and Filters
+
 For the data, we will use the Pipes and Filters architectural style, as this allows better manipulation of the data by modifying it with different filters. Additionally, since each filter is independent, we will achieve strong modularity and scalability.
-### Architectural Pattern
+
+### Architecture Patterns
 
 * #### MVP
+
 We will use the MVP Pattern because it allows for better organization of the code. Each component will have a specific role to fulfill: the Model will be in charge of the logic and data control, the View will handle the interface and receive user interactions, and the Presenter will communicate between these two parts. This approach enables code reuse, scalability, easy testing and maintainability.
 
 * #### Repository
+
 We will use Repositoryto conect the app with the data base. The becuace it centralizes data access logic, decouples business logic from persistence logic and ensures consistency. this will be in the MVP.
 
 ### Design Patterns
 
 * #### Singleton
+
 We will use the Singleton pattern for entities and the repositories that connect with the database. This will ensure consistency in all the operations we perform on the database and guarantee that the entities share the same format.
 
 * #### Facade
+
 We will use the Facade pattern to provide an easy way to interact with the GPS and other sensors in the application. This will make the app easier to use, as only the essential parts will be exposed. It ensures consistency because all API calls pass through the same point, and it promotes decoupling since the business logic does not depend directly on the APIs.
 
 * #### Adapter
+
 We will use the Adapter pattern to integrate external libraries and APIs with our application in a consistent way. This will make the app easier to maintain, since the adapter will translate incompatible interfaces into the format our system expects. It ensures consistency because all external calls are standardized through the adapter, and it promotes decoupling by allowing the business logic to remain independent of the specific details of APIs.
 
 * #### Builder
+
 We will use the Builder pattern to construct complex widgets and UI components step by step, ensuring flexibility and clarity in the creation process. This pattern allows us to separate the construction logic from the representation, so the same building process can create different visual or functional variations of a widget. It promotes reusability because the building steps are standardized, and it enhances maintainability by encapsulating the creation details. By using Builder, our application can generate dynamic interfaces efficiently, adapting to different contexts without duplicating code.
 
 
