@@ -35,7 +35,7 @@ A synchronized bottom carousel displays restaurant information (name, distance, 
 ### 6. Proximity-Based Sorting
 Restaurants are automatically sorted based on their distance from the user, with real-time distance calculations.
 
-### 7. Profile Management
+### 7. Profile Management (External Services)
 A user account feature that allows individuals to view and update their personal information, such as name, contact details, and goals, ensuring their profile remains accurate and up to date.
 
 ### 8. AI-Powered Calorie Estimation (Smart feature):
