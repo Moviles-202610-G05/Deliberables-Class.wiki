@@ -24,6 +24,11 @@ The following business questions were implemented in this sprint:
 - **Justification:** This question provides social context to the user by informing them of their friends’ dining locations. It enhances engagement by encouraging shared experiences, fostering community interaction, and potentially influencing restaurant choice. From a business perspective, it can also highlight popular venues and support targeted promotions.
 - **Implementation:** The system collects location or check-in data from registered friends and triggers a push notification Messaging. Each notification includes the restaurant’s name and relevant details, ensuring real-time delivery. Data is securely managed to respect privacy, while aggregated insights can be used to analyze social dining trends.
 
+### BQ5 How many consecutive days does a user go without opening the app to search for restaurants?
+- **Type:** Direct User Experience Improvement 
+- **Justification:** This will allow us to identify periods of inactivity and send a notification after a certain number of days with personalized recommendations.
+- **Implementation:** The systems collects a log regarding last connection date in a database. A certain periods of time, it is scanned the users database and a notification is sent for those users that haven't connected for a period of time.
+
 ## 2) List of implemented features (IF)
 
 The following features were implemented during this sprint:
