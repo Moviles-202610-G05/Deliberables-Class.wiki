@@ -23,23 +23,25 @@ The following business questions were implemented in this sprint:
 
 The following features were implemented during this sprint:
 
-### 1. Interactive Map View
-A fully functional Google Maps integration that allows users to explore nearby restaurants in real time.
 
-### 2. Real-Time User Location Tracking
-The system retrieves and updates the user’s location dynamically, including permission handling for location access.
+### 1. Real-Time User Location Tracking (Sensor-Based Functionality)
+This feature uses the phone’s GPS sensor to retrieve the user’s current location in real time. It is necessary to calculate distances to restaurants and to support nearby recommendations.
 
-### 3. Dynamic Restaurant Discovery
-Restaurants are displayed as map markers and are dynamically updated based on user interaction and filters.
+### 2. Category-Based Filtering (Type 2 Business Question)
+This feature helps answer the Type 2 business question: **How many restaurants are currently available that match the user's preferences?**  
+By selecting categories such as burgers, pizza, or fast food, users immediately see only the restaurants that fit their preferences.
 
-### 4. Category-Based Filtering
-Users can filter restaurants using interactive chips (e.g., Burgers, Pizza, Fast Food), which update both the map markers and the restaurant list in real time.
+### 3. Proximity-Based Sorting (Context-Aware Functionality)
+This feature adapts the restaurant list based on the user’s current context, specifically their physical location. The app automatically sorts restaurants by distance, helping users make faster decisions when they are between classes.
 
-### 5. Bottom Carousel with Restaurant Details
-A synchronized bottom carousel displays restaurant information (name, distance, rating), updating instantly when a marker is selected.
+### 4. Dynamic Restaurant Discovery (Smart Feature)
+This feature updates restaurant markers and visible options dynamically according to filters and user location. It is considered a smart feature because it reduces user effort by automatically presenting the most relevant restaurants.
 
-### 6. Proximity-Based Sorting
-Restaurants are automatically sorted based on their distance from the user, with real-time distance calculations.
+### 5. Interactive Map View (External Services)
+This feature integrates Google Maps into the application, allowing users to explore restaurants visually on a live map. It depends on an external service for map rendering, geolocation support, and marker display.
+
+### 6. Bottom Carousel with Restaurant Details (User Experience Support Feature)
+This feature synchronizes map interaction with restaurant information such as name, distance, and rating. It improves the browsing experience by providing quick access to relevant details without leaving the map view.
 
 ### 7. Profile Management (External Services)
 A user account feature that allows individuals to view and update their personal information, such as name, contact details, and goals, ensuring their profile remains accurate and up to date.
