@@ -38,8 +38,13 @@ Restaurants are automatically sorted based on their distance from the user, with
 ### 7. Profile Management
 A user account feature that allows individuals to view and update their personal information, such as name, contact details, and goals, ensuring their profile remains accurate and up to date.
 
-### 8. AI-Powered Calorie Estimation:
+### 8. AI-Powered Calorie Estimation (Smart feature):
 Intelligent functionality that uses AI to estimate food calories from photos taken with the camera or gallery.
+
+### 9. User Authentication (Login Feature):
+A complete user authentication system implemented with Firebase Authentication. It allows for secure registration, login, and logout, while saving the user's authentication state.
+
+
 
 ## 3) Analytics pipeline (AP)
 
