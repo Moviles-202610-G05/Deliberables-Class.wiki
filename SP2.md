@@ -52,6 +52,10 @@ Intelligent functionality that uses AI to estimate food calories from photos tak
 ### 9. User Authentication (Login Feature):
 A complete user authentication system implemented with Firebase Authentication. It allows for secure registration, login, and logout, while saving the user's authentication state.
 
+### 10. Conection with data base (External Services)
+We conected all the information to Frebase to have persistency and we have the same database the aplicactions.
+
+### 11. Camera Sensor-Based Functionality)
 
 
 ## 3) Analytics pipeline (AP)
