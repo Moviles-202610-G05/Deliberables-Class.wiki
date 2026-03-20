@@ -1,5 +1,32 @@
 ## 1) Implemented Business Question
+The following business questions were implemented in this sprint:
+
+### BQ1 – How many restaurants are currently available that match the user's preferences?
+- **Type:** Direct User Experience Improvement  
+- **Rationale:** This helps reduce decision time by showing users only relevant options based on their preferences (e.g., category filters such as burgers, pizza, etc.).  
+- **Implementation:** The map view dynamically updates restaurant markers and the bottom carousel based on selected filters, allowing real-time visualization of matching options.
+
 ## 2) Implemented Functionalities
+The following features were implemented during this sprint:
+
+### 1. Interactive Map View
+A fully functional Google Maps integration that allows users to explore nearby restaurants in real time.
+
+### 2. Real-Time User Location Tracking
+The system retrieves and updates the user’s location dynamically, including permission handling for location access.
+
+### 3. Dynamic Restaurant Discovery
+Restaurants are displayed as map markers and are dynamically updated based on user interaction and filters.
+
+### 4. Category-Based Filtering
+Users can filter restaurants using interactive chips (e.g., Burgers, Pizza, Fast Food), which update both the map markers and the restaurant list in real time.
+
+### 5. Bottom Carousel with Restaurant Details
+A synchronized bottom carousel displays restaurant information (name, distance, rating), updating instantly when a marker is selected.
+
+### 6. Proximity-Based Sorting
+Restaurants are automatically sorted based on their distance from the user, with real-time distance calculations.
+
 ## 3) Pipeline
 
 ![Pipeline](https://github.com/user-attachments/assets/0f427106-1037-4f7f-8bb2-9ecd44c2064d)
