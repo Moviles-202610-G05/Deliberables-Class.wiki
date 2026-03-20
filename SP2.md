@@ -13,6 +13,12 @@ The following business questions were implemented in this sprint:
 - **Justification:** This question aims to measure the actual use of the AI-based calorie estimation functionality. Your answer will help determine if this smart feature is being used by users and if it is relevant to the overall application experience.
 - **Implementation:** Every time a user takes or uploads a photo to analyze a dish using the AI ​​functionality, the application logs an event in Firebase. These events are then stored in BigQuery and can be queried to count how many photos have been sent to the calorie analysis service during a specific period.
 
+### BQ3 – How much time does the users stay in the home page?
+
+- **Type:** App’s Telemetry
+- **Justification:** This question helps evaluate user engagement with the home screen and determine whether its design and content are effective. If users spend very little time, it may indicate poor usability or lack of relevant content; if they spend too much time, it may suggest difficulty in finding options. This insight can guide UI improvements and potential monetization strategies such as ad placement.
+- **Implementation:** Two events are recorded, one when the user enters the home screen and the other when the user leaves it. Each event includes a timestamp and user identifier. The time spent is calculated as the difference between these two events per session. The results are then aggregated to obtain metrics such as average time per session or per user and visualized in dashboards to analyze engagement patterns.
+
 ## 2) List of implemented features (IF)
 
 The following features were implemented during this sprint:
