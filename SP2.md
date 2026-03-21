@@ -148,6 +148,9 @@ We will use the Adapter pattern to integrate external libraries and APIs with ou
 
 We will use the Builder pattern to construct complex widgets and UI components step by step, ensuring flexibility and clarity in the creation process. This pattern allows us to separate the construction logic from the representation, so the same building process can create different visual or functional variations of a widget. It promotes reusability because the building steps are standardized, and it enhances maintainability by encapsulating the creation details. By using Builder, our application can generate dynamic interfaces efficiently, adapting to different contexts without duplicating code.
 
+![Diagram](https://github.com/user-attachments/assets/08f5ebf8-b951-4735-af0c-1df2f42e4acb)
+[Diagram](https://github.com/user-attachments/assets/08f5ebf8-b951-4735-af0c-1df2f42e4acb)
+
 ## 5) Ethics Video
 
 https://youtu.be/qBAnIuzB__Y
