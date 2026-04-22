@@ -28,6 +28,12 @@
 
 ## Flutter
 
+1. Updating nutrition goals offline: When the user attempts to update their calorie, protein, carbohydrate, or fat goals from user_screen.dart without an internet connection, the app mitigates the risk of data loss by using relational local storage with SQLite and deferred synchronization once the connection is restored.
+
+2. Updating profile information offline: When the user edits personal information from info_user_screen.dart without an available network connection, the app immediately saves the changes locally and automatically syncs them with Firestore when it detects that the connection has been restored. 
+
+Translated with [DeepL.com](https://www.deepl.com/?utm_campaign=product&utm_source=web_translator&utm_medium=web&utm_content=copy_free_translation) (free version)
+
 # 3. Functionalities
 
 # 4. Business questions
