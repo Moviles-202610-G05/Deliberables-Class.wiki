@@ -4,7 +4,7 @@
 
 ## Kotlin
 
-anaged Connectivity Scenarios
+managed Connectivity Scenarios
 1. Offline-First Restaurant Access (Disconnected State): When the device is offline, the app retrieves restaurant metadata, menu items, and detailed descriptions from a local relational database rather than failing with a network timeout.
 1. Persistent Social Feed Browsing: Previously fetched food posts and reviews are stored in the local database, allowing the user to scroll through their feed and view historical content without a cellular or Wi-Fi signal.
 1. Resilient Media Rendering: To complement the text-based local database, high-resolution images for menus and banners are served from an LRU-managed disk cache, ensuring a complete visual experience during network outages.
