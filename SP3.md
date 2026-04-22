@@ -4,27 +4,26 @@
 
 ## Kotlin
 
-1. Cache-First Detail Loading (Intermittent Connectivity): When a user navigates from the Map to the Restaurant Detail screen, the app manages the risk of network timeout by utilizing an "initial data" injection and an LRU Memory Cache.
-1. Offline Social Feed Access (Disconnected State): Users can browse previously loaded food posts and reviews without an active connection by retrieving data from a high-capacity HashMap structure.
-1. Persisted Media Rendering: Image resources for menus and restaurant banners are served from a disk-level cache when the network is unavailable, preventing UI "blanks" or broken image icons.
-
+anaged Connectivity Scenarios
+1. Offline-First Restaurant Access (Disconnected State): When the device is offline, the app retrieves restaurant metadata, menu items, and detailed descriptions from a local relational database rather than failing with a network timeout.
+1. Persistent Social Feed Browsing: Previously fetched food posts and reviews are stored in the local database, allowing the user to scroll through their feed and view historical content without a cellular or Wi-Fi signal.
+1. Resilient Media Rendering: To complement the text-based local database, high-resolution images for menus and banners are served from an LRU-managed disk cache, ensuring a complete visual experience during network outages.
 ### Design Solutions and Implementation Arguments
-
-* **Restaurant Details: android.util.LruCache<String, MapRestaurant>:**
-  * Design Choice: We implement an LruCache to store the last 50 visited MapRestaurant objects, allocating 15% of the available application RAM.
-  * Argument: This strategy manages the "Least Recently Used" items to prevent OutOfMemory (OOM) errors. By prioritizing recently viewed restaurants, we ensure that if a user loses connection while toggling between the Map and a specific Detail view, the data is served instantly (0ms latency). This is critical because restaurant details are high-revisit objects but limited in total count compared to posts.
-* **Social Feed & Posts: android.util.HashMap<String, Post>:**
-  * Design Choice: For the large collection of community posts and reviews, we utilize a HashMap for local state management within the repository.
-  * Argument: As our collection of posts grows into the thousands, the HashMap provides constant-time performance (O(1)) for both get and put operations. By setting an appropriate initial capacity and load factor, we avoid the performance degradation seen in linear lists during offline searches or feed scrolling.
-* **Image Handling: Picasso/Glide Strategy:**
-  * Design Choice: We utilize the automatic defaults of the library (Picasso/Glide) to manage media, specifically the 3-download thread configuration and the disk cache (typically 2% of storage up to 50MB).
-  * Argument: Using a library-managed LRU memory cache (15% of RAM) and an OkHttp-based disk cache (min 5MB) ensures that menu item images and restaurant banners persist across app restarts. This manages the "Offline Start" scenario where a user might want to check a menu they saw earlier while at a location with poor reception.
+* Restaurant Details & Social Feed: Local Relational Database (SQLite/Room)
+  * Design Choice: We replace volatile memory structures with a persistent Relational Database. This local storage acts as a middleware cache for MapRestaurant, MenuItem, and Post entities.
+  * Argument: While an LruCache or HashMap provides speed, they are wiped when the application process is killed. By using a relational database, we ensure Permanent Eventual Connectivity. A relational structure allows us to maintain complex data integrity (e.g., linking MenuItems to a specific RestaurantID) which is difficult to manage in a simple HashMap. This ensures that even after a phone restart, the user can access the details of restaurants they have previously interacted with.
+* Memory Optimization: android.util.LruCache<K, V>
+  * Design Choice: We maintain an LruCache layer (allocating 15% of RAM) as a "Fast-Cache" sitting above the local database.
+  * Argument: Accessing a database on disk is slower than RAM. We use the LRU Cache to store the most active objects currently being viewed in the RestaurantDetailViewModel. This prevents "Least Recently Used" items from clogging memory while providing the $0ms$ latency required for high-performance UI transitions, only hitting the relational database when the memory cache misses.
+* Image Handling: Picasso with OkHttp Disk Persistence
+  * Design Choice: We utilize Picasso integrated with an OkHttp client configured with a dedicated disk cache (2% of storage, up to 50MB).
+  * Argument: Image data is too large for a relational database. By using a standalone library with a disk cache, we manage eventual connectivity for media. Picasso’s internal LRU memory cache (15% of RAM) handles immediate scroll performance, while the disk cache manages the "Offline Start" scenario, ensuring that menu images persist even if the network is unavailable during the initial app launch.
 
 ### App Behavior and Functionality
 
-* On Detail Request: The RestaurantDetailViewModel first checks if initialData was passed from the Map (leveraging the existing memory state). If the network is unavailable, the repository attempts to pull the MapRestaurant from the LruCache.
-* On Feed Scroll: The social feed populates from the HashMap. If a network call fails, the UI continues to display the persisted collection, and a "Retry" synchronization trigger is queued for when connectivity is restored.
-* On Image Load: Picasso/Glide detects the offline state and pulls from the disk cache. If the image is not in the cache and the device is offline, a local placeholder resource is shown, maintaining the aesthetic integrity of the RestaurantDetail.kt layout.
+* On Detail Request: The RestaurantDetailViewModel executes a "Double-Check" logic: it first attempts to populate from the LruCache. If empty, it queries the Local Relational Database. Simultaneously, it attempts a background Firebase fetch to update the local database, ensuring the user sees old data immediately rather than a loading spinner.
+* On Feed Scroll: The social feed is loaded directly from the local database's Post table. If a network connection is detected, the app performs a delta-sync, downloading only new posts and inserting them into the relational structure, keeping the local state eventually consistent with Firestore.
+* On Image Load: Picasso detects the offline state and resolves the image URI from the disk cache. If the image was never downloaded, a local placeholder is rendered to maintain the layout integrity of the RestaurantDetail.kt view.
 
 ## Flutter
 
