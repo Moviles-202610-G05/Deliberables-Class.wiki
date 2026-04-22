@@ -38,6 +38,14 @@ This wiki serves as a centralized repository for all deliverables produced durin
   → [Go to Sprint 2 Page](SP2)
 
 ---
+### Sprint 3
+---
+#### Week 2
+- **Sprint 2 Deliverable**
+  → [Go to Sprint 3 Page](SP3)
+
+
+---
 ## Team Members
 - **Frank Worman Garcia Eslava**  
   Student ID: **201912534**
