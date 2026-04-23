@@ -83,6 +83,24 @@
 
 # 3. Functionalities
 
-
+| ID | Feature | Description | Related Functionality |
+|----|---------|-------------|----------------------|
+| F01 | Real-Time User Location Tracking | Uses the phone's GPS sensor to retrieve the user's current location in real time. It is necessary to calculate distances to restaurants and to support nearby recommendations. | S2 Feature — Sensor-Based Functionality |
+| F02 | Category-Based Filtering | Allows users to filter restaurants by categories such as burgers, pizza, or fast food. Users immediately see only the restaurants that match their preferences. | S2 Feature — Type 2 Business Question |
+| F03 | Proximity-Based Sorting | Automatically sorts restaurants by distance based on the user's current location, helping users make faster decisions when they are between classes. | S2 Feature — Context-Aware Functionality |
+| F04 | Dynamic Restaurant Discovery | Updates restaurant markers and visible options dynamically according to filters and user location, automatically presenting the most relevant restaurants without user effort. | S2 Feature — Smart Feature |
+| F05 | Interactive Map View | Integrates Google Maps into the application, allowing users to explore restaurants visually on a live map with markers, geolocation support, and category-based display. | S2 Feature — External Services |
+| F06 | Bottom Carousel with Restaurant Details | Synchronizes map interaction with restaurant information such as name, distance, and rating, providing quick access to relevant details without leaving the map view. | S2 Feature — User Experience Support Feature |
+| F07 | Profile Management | Allows users to view and update their personal information, such as name, contact details, and nutritional goals, ensuring their profile remains accurate and up to date. | S2 Feature — External Services |
+| F08 | AI-Powered Calorie Estimation | Intelligent functionality that uses AI to estimate food calories and nutritional content from photos taken with the camera or selected from the gallery. | S2 Feature — Smart Feature |
+| F09 | User Authentication | A complete authentication system that allows secure registration, login, and logout while saving the user's authentication state across sessions. | S2 Feature — Login Feature |
+| F10 | Connection with Database | Connects the application to Firebase to ensure data persistence and real-time synchronization, guaranteeing consistency and reliability across the platform. | S2 Feature — External Services |
+| F11 | Restaurant Registration | Uses the device's camera during restaurant registration to capture photos of the establishment and menu items, which are stored and linked to the restaurant's profile. | S2 Feature — Sensor-Based Functionality |
+| F12 | Notifications | Sends notifications to inform users where their friends are currently having lunch, fostering real-time social interaction and shared dining experiences. | S2 Feature — Type 2 Business Question |
+| F13 | Offline Nutritional Goals Update | When the user has no internet connection and tries to update their nutritional goals, the app saves the changes locally and syncs them with the server automatically once the connection is back. | Eventual Connectivity Strategy — Local Storage Strategy |
+| F14 | Offline Profile Update | When the user edits their profile without a network connection, the changes are saved locally and sent to the server as soon as internet access is available again. | Eventual Connectivity Strategy — Local Storage Strategy |
+| F15 | Offline AI Nutritional Analysis | When the user takes a food photo without an internet connection, the app saves the request locally. Once the connection is restored, the analysis is processed automatically in the background and the user receives a notification when the result is ready. | Eventual Connectivity Strategy — Multi-threading Strategy — Local Storage Strategy |
+| F16 | Offline Login | When the user opens the app without an internet connection, the app uses previously saved login data to grant access to features that do not require a network connection. | Eventual Connectivity Strategy — Local Storage Strategy |
+| F17 | Food Image Caching in Meal Cards | Food images from analyzed meals are displayed and temporarily cached during the active app session. Once the app is restarted, the images are cleared from the cache. | Caching Strategy |
 
 # 4. Business questions
