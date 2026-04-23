@@ -104,3 +104,7 @@
 | F17 | Food Image Caching in Meal Cards | Food images from analyzed meals are displayed and temporarily cached during the active app session. Once the app is restarted, the images are cleared from the cache. | Caching Strategy |
 
 # 4. Business questions
+
+| ID | Business Question | Type | Rationale | Implemented By |
+|----|-------------------|------|-----------|----------------|
+| BQ1 | What patterns of time and day of the week indicate when users are most likely to choose a restaurant? | Type 4 – Benefits from Data | Identifies the best moments to send recommendation notifications and allows restaurants to pay for visibility during peak decision-making hours | Sebastian Palma |
