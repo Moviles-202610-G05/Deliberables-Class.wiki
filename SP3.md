@@ -138,6 +138,5 @@
 
 | ID | Business Question | Type | Rationale | Implemented By |
 |----|-------------------|------|-----------|----------------|
-| BQ1 | What patterns of time and day of the week indicate when users are most likely to choose a restaurant? | Type 4 – Benefits from Data | Identifies 
-the best moments to send recommendation notifications and allows restaurants to pay for visibility during peak decision-making hours | Sebastian Palma |
+| BQ1 | What patterns of time and day of the week indicate when users are most likely to choose a restaurant? | Type 4 – Benefits from Data | Identifies the best moments to send recommendation notifications and allows restaurants to pay for visibility during peak decision-making hours | Sebastian Palma |
 | BQ2 | What patterns of time and day of the week indicate when users are most likely to choose a restaurant? | Type 4 – Benefits from Data | Identifies the best moments to send recommendation notifications and allows restaurants to pay for visibility during peak decision-making hours | Sebastian Palma |
