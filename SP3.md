@@ -1,4 +1,9 @@
-# 1) S2 features
+
+
+
+# 1) Multithreading
+
+##
 
 # 2) Eventual connectivity
 
@@ -52,6 +57,10 @@
 
 4. Offline Login: When a user opens the app without an internet connection, the app verifies the authentication token and basic user data previously stored in SharedPreferences, granting access to features that do not require a network connection.
 
+5. Offline restaurant feed access: When the user wants to view the restaurant feed without an internet connection, the app mitigates the risk of service interruption by using relational local storage with SQLite to cache previously loaded restaurant data (such as names, menus, ratings, and images metadata), allowing the feed to remain accessible offline and automatically synchronizing fresh content once the connection is restored.
+
+6. Offline restaurant or user creation: When the user attempts to create a new restaurant profile or user account without an internet connection, the app mitigates the risk of data loss by storing the submitted information locally in device files using file-based storage, preserving the pending registration data offline and automatically synchronizing it with the server once the connection is restored.
+
 ### Design Solutions and Implementation Arguments
  
 * Nutritional Goals and User Profile via SQLite
@@ -72,6 +81,19 @@
 
   * Argument:  The Cache Manager is designed to cache resources downloaded from the network, not to queue write operations that haven't yet been performed. SQLite's main advantage over simply displaying an error and asking the user to try again is that it preserves the complete state of a pending operation even after restarting the application. In other words, if the user scans a meal, loses the connection, closes the application, and reopens it hours later, the image and its metadata are still in the local table exactly as they were, and the scan is automatically completed the moment a connection is detected, without the user having to do anything or repeat the process.
 
+
+* Restaurant screen via SQLite
+
+  *Design Decision: A local relational database using SQLite is implemented to cache restaurant feed data, including restaurant names, categories, ratings, menus, and image references. Cached records include an additional flag is_updated to identify which content requires refreshing once connectivity is restored.
+
+  *Argument: A relational database allows structured storage of multiple restaurant records, efficient querying, filtering, and organized offline access. The key advantage over depending entirely on live API calls is that SQLite survives app closure. In other words, if the user opens the restaurant feed, closes the app, and later reopens it without an internet connection, the previously loaded feed remains available and can be refreshed automatically as soon as a network connection is available, without the user having to reload the content manually.
+
+*Restaurant or User Creation via File Storage
+
+  *Design Decision: Local file-based storage is implemented to save pending restaurant registrations and user account creation requests when the device is offline. Each pending submission is stored as a structured file containing the entered data and a synchronization status field is_synchronized.
+
+  *Argument: File storage is suitable for preserving complete form submissions as independent objects without requiring a relational structure. The key advantage over only retrying the remote request is that local files survive app closure and device restarts. In other words, if the user creates a restaurant profile or registers a new account, closes the app, and reopens it later without internet access, the submitted data remains safely stored and is synchronized automatically once a network connection becomes available, without the user having to repeat the registration process.
+
 ### App Behavior and Functionality
 
 * When updating nutritional goals or profiles: The UserPresenter checks for network availability before calling UserRepository. If there is no connection, it writes the UserProfile or NutritionGoals object to SQLite and immediately updates the UI with the new values. Upon reconnection, the listener reads all records, sending those that are not synchronizing.
@@ -80,6 +102,9 @@
 
 * When attempting to analyze the calories in an image offline: tracker_user_screen detects the lack of connection before calling NutritionApiService. It displays the message "Your meal will be analyzed when connection is restored" to the user and persists the image to a SQLite table. Upon re-establishing the connection, the analysis is processed via multi-threading without requiring the user to return to the screen, and the food appears in the history.
 
+*When viewing the restaurant feed offline: The RestaurantPresenter checks for network availability before calling RestaurantRepository. If there is no connection, it retrieves the previously cached restaurant feed data from SQLite and immediately updates the UI with the available restaurants. Upon reconnection, the listener requests fresh data from the remote source, updates the local cache, and refreshes the UI with the latest restaurant information.
+
+*When creating a restaurant or user offline: The RegistrationPresenter checks for network availability before calling RegistrationRepository. If there is no connection, it writes the RestaurantProfile or UserAccount object to local file storage and immediately updates the UI with a pending confirmation state. Upon reconnection, the listener reads all pending files, sending those that are not synchronized, and updates the UI once the creation process has been successfully completed.
 
 # 3. Functionalities
 
