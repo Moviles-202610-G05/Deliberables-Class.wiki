@@ -3,7 +3,11 @@
 
 # 1) Multithreading
 
-##
+##Restaurant Creation and Menu Upload via Async/Await (Future-based Multithreading)
+
+* Design Decision: A Future-based asynchronous execution model using async/await is implemented in Flutter to handle the sequential creation of a restaurant and its associated menu items. The system first executes presenterRestaurant.agregarRestaurante(...), and only if it returns a successful response (true), it proceeds to execute presenterMenu.crearPlatos(menuItems).
+
+* Argument: Using Future with await allows non-blocking execution while preserving a strict order of operations between dependent tasks. This ensures that menu creation only occurs after the restaurant has been successfully registered, preventing inconsistent or orphaned data. The key advantage over synchronous execution is improved responsiveness of the UI thread, since the app remains interactive while network or database operations are processed asynchronously. In other words, when the user creates a restaurant and submits its menu, the system handles both operations in a controlled asynchronous flow, ensuring data integrity without freezing the interface or requiring manual retries.
 
 # 2) Eventual connectivity
 
@@ -127,9 +131,13 @@
 | F15 | Offline AI Nutritional Analysis | When the user takes a food photo without an internet connection, the app saves the request locally. Once the connection is restored, the analysis is processed automatically in the background and the user receives a notification when the result is ready. | Eventual Connectivity — Multi-threading — Local Storage |
 | F16 | Offline Login | When the user opens the app without an internet connection, the app uses previously saved login data to grant access to features that do not require a network connection. | Eventual Connectivity — Local Storage |
 | F17 | Food Image Caching in Meal Cards | Food images from analyzed meals are displayed and temporarily cached during the active app session. Once the app is restarted, the images are cleared from the cache. | Caching |
+| F18 |Offline Restaurant screen Access | Restaurant feed data (names, menus, ratings, images metadata) is cached locally in SQLite and displayed when there is no internet connection. Once the app restarts, the cached data remains available until it is refreshed or overwritten upon reconnection. | SQLite — Local Storage|
+| F19 | Offline Restaurant/User Creation | Restaurant profiles and user account creation data are stored locally in file-based storage when there is no internet connection. Once synchronization is successful after reconnection, the local files are deleted or marked as synchronized. | File-Based Storage |
 
 # 4. Business questions
 
 | ID | Business Question | Type | Rationale | Implemented By |
 |----|-------------------|------|-----------|----------------|
-| BQ1 | What patterns of time and day of the week indicate when users are most likely to choose a restaurant? | Type 4 – Benefits from Data | Identifies the best moments to send recommendation notifications and allows restaurants to pay for visibility during peak decision-making hours | Sebastian Palma |
+| BQ1 | What patterns of time and day of the week indicate when users are most likely to choose a restaurant? | Type 4 – Benefits from Data | Identifies 
+the best moments to send recommendation notifications and allows restaurants to pay for visibility during peak decision-making hours | Sebastian Palma |
+| BQ2 | What patterns of time and day of the week indicate when users are most likely to choose a restaurant? | Type 4 – Benefits from Data | Identifies the best moments to send recommendation notifications and allows restaurants to pay for visibility during peak decision-making hours | Sebastian Palma |
