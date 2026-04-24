@@ -3,7 +3,7 @@
 
 # 1) Multithreading
 
-##Restaurant Creation and Menu Upload via Async/Await (Future-based Multithreading)
+## Restaurant Creation and Menu Upload via Async/Await (Future-based Multithreading)
 
 * Design Decision: A Future-based asynchronous execution model using async/await is implemented in Flutter to handle the sequential creation of a restaurant and its associated menu items. The system first executes presenterRestaurant.agregarRestaurante(...), and only if it returns a successful response (true), it proceeds to execute presenterMenu.crearPlatos(menuItems).
 
