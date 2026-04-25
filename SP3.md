@@ -151,3 +151,7 @@ To prevent UI freezing and Application Not Responding (ANR) errors, we moved all
 | BQ1 | What patterns of time and day of the week indicate when users are most likely to choose a restaurant? | Type 4 – Benefits from Data | Identifies the best moments to send recommendation notifications and allows restaurants to pay for visibility during peak decision-making hours | Sebastian Palma |
 | BQ2 | What patterns of time and day of the week indicate when users are most likely to choose a restaurant? | Type 4 – Benefits from Data | Identifies the best moments to send recommendation notifications and allows restaurants to pay for visibility during peak decision-making hours | Sebastian Palma |
 | BQ3 | What is the similarity between user preferences on food and the labels of the food that it scan throug AI? | Type 4 – Benefits from Data | Identififes if user eating habits are following the user described preferences at the login stage. This is very useful as preferences of people change and we might advertise better deals | Juan Ardila |
+
+# 5. Ethics component
+
+https://youtu.be/cOSU8-oDmpQ
