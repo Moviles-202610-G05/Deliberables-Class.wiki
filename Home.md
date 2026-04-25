@@ -41,7 +41,7 @@ This wiki serves as a centralized repository for all deliverables produced durin
 ### Sprint 3
 ---
 #### Week 2
-- **Sprint 2 Deliverable**
+- **Sprint 3 Deliverable**
   → [Go to Sprint 3 Page](SP3)
 
 
