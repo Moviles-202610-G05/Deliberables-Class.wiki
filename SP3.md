@@ -9,6 +9,16 @@
 
 * Argument: Using Future with await allows non-blocking execution while preserving a strict order of operations between dependent tasks. This ensures that menu creation only occurs after the restaurant has been successfully registered, preventing inconsistent or orphaned data. The key advantage over synchronous execution is improved responsiveness of the UI thread, since the app remains interactive while network or database operations are processed asynchronously. In other words, when the user creates a restaurant and submits its menu, the system handles both operations in a controlled asynchronous flow, ensuring data integrity without freezing the interface or requiring manual retries.
 
+## Image AI analysis and API call trheading
+
+To prevent UI freezing and Application Not Responding (ANR) errors, we moved all heavy operations off the Main Thread.
+
+* Dispatchers.IO: Both image processing (Base64 encoding) and API calls to OpenRouter are executed within the Dispatchers.IO context.
+
+* Non-Blocking UI: The TrackerViewModel uses withContext(Dispatchers.IO) for data fetching and analysis, ensuring the user can still interact with the app while the background task completes.
+
+* Asynchronous State Updates: Results are posted back to the UI state only after the background work is finished, maintaining a consistent single source of truth.
+
 # 2) Eventual connectivity
 
 ## Kotlin
@@ -140,3 +150,4 @@
 |----|-------------------|------|-----------|----------------|
 | BQ1 | What patterns of time and day of the week indicate when users are most likely to choose a restaurant? | Type 4 – Benefits from Data | Identifies the best moments to send recommendation notifications and allows restaurants to pay for visibility during peak decision-making hours | Sebastian Palma |
 | BQ2 | What patterns of time and day of the week indicate when users are most likely to choose a restaurant? | Type 4 – Benefits from Data | Identifies the best moments to send recommendation notifications and allows restaurants to pay for visibility during peak decision-making hours | Sebastian Palma |
+| BQ3 | What is the similarity between user preferences on food and the labels of the food that it scan throug AI? | Type 4 – Benefits from Data | Identififes if user eating habits are following the user described preferences at the login stage. This is very useful as preferences of people change and we might advertise better deals | Juan Ardila |
