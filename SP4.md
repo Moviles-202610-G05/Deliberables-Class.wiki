@@ -20,7 +20,7 @@
 |----|-------------------|------|-----------|----------------|
 | BQ1 | What is the average number of AI-powered meal analyses performed per active user per week, and which nutritional categories appear most frequently in the results? | Type 4 – Benefits from Data | Tracks AI meal analysis usage per user to identify premium tier candidates and justify a subscription model. The most frequent nutritional categories in results enable FoodGram to offer targeted visibility packages to aligned restaurants, creating a monetization channel based on real user behavior. | Sebastian Palma |
 
-# 6. List all the functionalities and design details that you implemented for this sprint
+# 6. List all the functionalities and design details 
 
 ## Features 
 
