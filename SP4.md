@@ -1,8 +1,29 @@
 # 1. Value Proposition
 
+The RestaurantDetailScreen adds value by showing important real-time restaurant information before the user decides where to eat. Instead of choosing blindly or walking to a restaurant without knowing its current state, the user can check availability, menu status, location, and reviews from one screen.
+
+This supports the value proposition of FoodGram because it reduces uncertainty, saves time, and helps students make a more informed restaurant decision.
+
+This feature is also connected to the revenue model because restaurants can benefit from keeping their profiles updated with live information, menu availability, promotions, and relevant details that help attract users.
+
 # 2. Micro-optimization strategies
 
 ## 2.1 Kotlin
+
+### RestaurantDetailScreen optimization
+
+The RestaurantDetailScreen was optimized because it displays several types of information at the same time: live availability, menu items, images, location, and reviews.
+
+Before the optimization, opening the restaurant detail view could require repeated remote reads and image loading. This could increase loading time and network usage.
+
+The optimization strategy used in Kotlin includes:
+
+- **FastCache / LRU memory cache:** stores recently loaded restaurant images and menu information.
+- **Room persistence:** stores restaurant detail data locally to reduce unnecessary remote reads.
+- **Firestore Snapshot Listeners:** updates live data such as availability and dish status without reloading the whole screen.
+- **FCM refresh strategy:** refreshes restaurant detail data only when this screen is active.
+
+After the optimization, the screen loads information faster, reduces repeated network calls, and behaves better when the connection is unstable.
 
 ## 2.2 Flutter
 
@@ -10,16 +31,28 @@
 
 ## 3.1 Kotlin
 
+| ID | Feature | Description | Related Functionality | Sprint |
+|----|---------|-------------|----------------------|--------|
+| F20 | Live Availability Card | Shows available seats by calculating `numberOfSeats - seatsOccupied`, with a progress bar that changes when the restaurant is near full capacity. | Context-Aware Functionality | S4 |
+| F21 | Real-Time Menu Availability | Displays dishes with `In Stock` and `Out of Stock` status so users know what is available before going to the restaurant. | Type 2 Business Question | S4 |
+| F22 | Restaurant Detail Data Synchronization | Uses Firestore Snapshot Listeners and FCM refresh strategy to keep restaurant information updated while the detail screen is active. | Eventual Connectivity — Multi-threading | S4 |
+| F23 | Restaurant Management View | Owner-side screen where restaurant managers can update live restaurant capacity. | Real-Time Information Feature | S4 |
+
 ## 3.2 Flutter
 
 # 4. New views in app
+
+## 4.1 Kotlin
+| ID | View | Description | Implemented By |
+|----|------|-------------|----------------|
+| V04 | Restaurant Management View | Owner-side view that allows restaurant managers to update occupied seats using the Capacity Management Card. These updates are saved to Firestore and reflected in real time for users. | Frank Garcia |
 
 # 5. New Bussines Questions
 
 | ID | Business Question | Type | Rationale | Implemented By |
 |----|-------------------|------|-----------|----------------|
 | BQ1 | What is the average number of AI-powered meal analyses performed per active user per week, and which nutritional categories appear most frequently in the results? | Type 4 – Benefits from Data | Tracks AI meal analysis usage per user to identify premium tier candidates and justify a subscription model. The most frequent nutritional categories in results enable FoodGram to offer targeted visibility packages to aligned restaurants, creating a monetization channel based on real user behavior. | Sebastian Palma |
-
+| BQ04 | What is the current occupancy level of the restaurant the user is considering before deciding where to eat? | Type 2 – Direct User Experience Improvement | Tracks whether users check live occupancy, available seats, menu stock, reviews, and location before choosing a restaurant. This helps evaluate if real-time restaurant details reduce uncertainty and support more informed decisions. | Frank Garcia |
 # 6. List all the functionalities and design details 
 
 ## Features 
