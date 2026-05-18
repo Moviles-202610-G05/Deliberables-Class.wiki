@@ -44,6 +44,12 @@ This wiki serves as a centralized repository for all deliverables produced durin
 - **Sprint 3 Deliverable**
   → [Go to Sprint 3 Page](SP3)
 
+---
+### Sprint 4
+---
+#### Week 16
+- **Sprint 4 Deliverable**
+  → [Go to Sprint 4 Page](SP4)
 
 ---
 ## Team Members
