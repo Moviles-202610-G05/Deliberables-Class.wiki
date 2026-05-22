@@ -27,7 +27,7 @@ After the optimization, the screen loads information faster, reduces repeated ne
 
 ## 2.2 Flutter
 
-### Micro-Optimization: Restaurant Feed — Lazy Rendering
+### Restaurant Feed — Lazy Rendering (Sebastian Palma)
 
 #### Scenario Definition
 
