@@ -133,6 +133,12 @@ every frame.
 |----|------|-------------|----------------|
 | V04 | Restaurant Management View | Owner-side view that allows restaurant managers to update occupied seats using the Capacity Management Card. These updates are saved to Firestore and reflected in real time for users. | Frank Garcia |
 
+## 4.2 Flutter 
+
+| ID | View | Description | Implemented By | Photo |
+|----|------|-------------|----------------|-------|
+| V01 | Saved View | Displays the restaurants and meals saved by the user, organized in two tabs. The Restaurants tab shows saved restaurant cards with name, rating, category, and distance. The Meals tab shows saved dish cards with name, restaurant, rating, and price. Tapping any card navigates directly to the corresponding restaurant detail screen. | Sebastian Palma | <img width="500" src="https://github.com/user-attachments/assets/c5935213-468b-4a76-ab8c-53f4e801dde1" /> <img width="500" src="https://github.com/user-attachments/assets/232d3da2-d0df-4d2f-ae17-0994b72eb7ba" /> |
+
 # 5. New Bussines Questions
 
 | ID | Business Question | Type | Rationale | Implemented By |
@@ -165,7 +171,7 @@ every frame.
 | F18 | Offline Restaurant Screen Access | Restaurant feed data (names, menus, ratings, images metadata) is cached locally in SQLite and displayed when there is no internet connection. Once the app restarts, the cached data remains available until it is refreshed or overwritten upon reconnection. | SQLite — Local Storage | S3 |
 | F19 | Offline Restaurant/User Creation | Restaurant profiles and user account creation data are stored locally in file-based storage when there is no internet connection. Once synchronization is successful after reconnection, the local files are deleted or marked as synchronized. | File-Based Storage | S3 |
 
-## Business Questions
+## All Business Questions
 
 | ID | Business Question | Type | Rationale | Implemented By | Sprint |
 |----|-------------------|------|-----------|----------------|--------|
