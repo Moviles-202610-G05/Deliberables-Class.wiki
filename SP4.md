@@ -27,6 +27,57 @@ After the optimization, the screen loads information faster, reduces repeated ne
 
 ## 2.2 Flutter
 
+### Micro-Optimization: Restaurant Feed — Lazy Rendering
+
+#### Scenario Definition
+
+The following sequence of user actions was used to evaluate the performance 
+of the restaurant feed screen:
+
+1. Navigate to the Search screen
+2. Wait for the restaurant list to fully load
+3. Scroll slowly down through the full list
+4. Scroll back up to the top
+
+#### Performance Analysis — Before Optimization
+
+##### GPU Rendering
+
+The frame timeline was recorded across three moments of the scenario. The first capture shows the screen loading, where two prominent jank frames (orange bars) are visible as Flutter constructs the entire restaurant list at once, reaching spikes above 27ms against the 16ms budget required to maintain 60 FPS, with an average of 62 FPS that masks the initial cost. The second capture shows the scroll downward, where jank frames appear repeatedly and consistently throughout the motion, dropping the average to 58 FPS, confirming that the rendering thread is under continuous pressure as Flutter attempts to manage all card widgets simultaneously during scroll. The third capture shows the scroll upward, where jank frames persist at a similar frequency, maintaining 60 FPS average but with visible spikes that indicate the widget tree is still performing unnecessary work even when revisiting already-seen content.
+
+<img width="1119" height="140" alt="image" src="https://github.com/user-attachments/assets/e59e9ee9-83fa-48c7-b495-a0f7976771c4" />
+
+<img width="1090" height="139" alt="image" src="https://github.com/user-attachments/assets/1329c5e1-ddd4-488a-81aa-cb6458dd0ebd" />
+
+<img width="1100" height="141" alt="image" src="https://github.com/user-attachments/assets/05431a04-c284-4174-b5ef-76ecfb27a2dc" />
+
+##### Overdrawing
+
+The overdraw analysis shows the screen rendering primarily at level 1 (blue), meaning each pixel is drawn approximately once across most of the interface. The slight purple tint visible in certain areas such as the category filter row and the restaurant cards indicates isolated level 2 overdraw, caused by layered decorations like background colors stacked on top of the scaffold. However, overdraw is not the primary source of the performance issue in this screen — the rendering cost is concentrated in widget construction rather than pixel painting.
+
+<img width="577" height="1286" alt="image" src="https://github.com/user-attachments/assets/0f2f1363-e665-4537-81aa-f846de060ae1" />
+
+##### Memory Management
+
+The memory chart shows the heap growing steadily from the moment the restaurant list loads, with several Garbage Collection events triggered shortly after (pink triangles), indicating that the allocation rate was high enough to prompt the runtime to reclaim memory. The blue dots represent memory allocation events that cluster at the start of the scenario, consistent with Flutter instantiating all restaurant card widgets at once. The orange segments show the Dart heap growing and stabilizing at an elevated level throughout the scroll, rather than staying flat, which confirms that objects are being created and held in memory for widgets that are not yet visible on screen. In an optimized implementation, the heap should remain flat during scroll as only the visible cards are constructed and the rest are discarded.
+
+<img width="1132" height="151" alt="image" src="https://github.com/user-attachments/assets/541f60e4-5c2c-4a19-8a76-02e32d2f1e07" />
+
+
+##### Threading
+
+The CPU flame chart recorded a total duration of 654.6ms with 381 samples at a 582Hz sampling rate, showing the UI thread under sustained load throughout the scenario. The dominant call stacks are `RendererBinding.drawFrame`, `BuildOwner.buildScope`, and `PaintingContext.repaintComposited`, which together indicate that Flutter is spending most of its time laying out and painting widgets on every frame. The presence of `StatefulElement.performRebuild` and `Element.rebuild` deep in the call tree confirms that the widget tree is being fully reconstructed during scroll rather than reusing 
+existing elements. The `ImageLoad` entries visible mid-chart suggest that image decoding is also competing for UI thread time, adding to the frame budget pressure during scroll.
+
+<img width="886" height="444" alt="image" src="https://github.com/user-attachments/assets/3ec4dfdd-a743-46fd-a11b-5b1613221f6f" />
+
+#### Root Cause
+
+The restaurant list is built using `ListView.builder` with `shrinkWrap: true` and `NeverScrollableScrollPhysics()` inside a `SliverToBoxAdapter`. While `ListView.builder` is designed to build items lazily, setting `shrinkWrap: true` forces Flutter to compute the full height of the list upfront. This completely defeats lazy rendering — every `RestaurantCard` in the list is constructed and laid out simultaneously, regardless of whether it is visible on screen. With 20–30 restaurant cards, each containing images, text, badges, and nested widgets, this represents a significant and unnecessary amount of work on every frame.
+
+<img width="1802" height="1812" alt="Sprint 4 micro antes" src="https://github.com/user-attachments/assets/ec9e07e2-a5b2-4a81-8183-1fab3d560879" />
+
+
 # 3. New features in app
 
 ## 3.1 Kotlin
