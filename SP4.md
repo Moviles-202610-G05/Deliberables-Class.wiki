@@ -136,34 +136,35 @@ image 1 captures the moment the user navigates to the "Add Menu" screen showing 
 
 Image 1
 <img width="1568" height="167" alt="image" src="https://github.com/user-attachments/assets/dc5607f3-5998-4dc0-8f60-16b71bee763c" />
-<img width="1568" height="167" alt="image" src="https://github.com/user-attachments/assets/dc5607f3-5998-4dc0-8f60-16b71bee763c" />
 Image 2
-<img width="1176" height="230" alt="image" src="https://github.com/user-attachments/assets/c1a4eec0-8714-4717-ba11-96fe8cbb8322" />
 <img width="1176" height="230" alt="image" src="https://github.com/user-attachments/assets/c1a4eec0-8714-4717-ba11-96fe8cbb8322" />
 Image 3
 <img width="1603" height="190" alt="image" src="https://github.com/user-attachments/assets/511659fa-17b0-43c7-9e3e-4b67d2d5f91c" />
-<img width="1603" height="190" alt="image" src="https://github.com/user-attachments/assets/511659fa-17b0-43c7-9e3e-4b67d2d5f91c" />
+
 
 
 
 
 ##### Overdrawing
 
-The overdraw analysis shows the screen rendering primarily at level 1 (blue), meaning each pixel is drawn approximately once across most of the interface. The slight purple tint visible in certain areas such as the category filter row and the restaurant cards indicates isolated level 2 overdraw, caused by layered decorations like background colors stacked on top of the scaffold. However, overdraw is not the primary source of the performance issue in this screen. The rendering cost is concentrated in widget construction rather than pixel painting.
+The overdraw analysis reveals that the interface is mostly rendered at level 1 (blue), indicating that pixels are generally painted only once throughout the screen. This suggests that excessive pixel redrawing is not a significant issue in this case. Instead, the main performance bottleneck is related to the creation and rebuilding of widgets, which contributes more to the rendering overhead than the painting process itself in the diferent screens.
 
-<img width="572" height="1286" alt="image" src="https://github.com/user-attachments/assets/0f2f1363-e665-4537-81aa-f846de060ae1" />
+<img width="1080" height="2400" alt="Screenshot_20260522-180947 foodgram" src="https://github.com/user-attachments/assets/d6289be7-0fbd-4b9a-936f-8b0d6e03b8fa" />
+
+<img width="1080" height="2400" alt="Screenshot_20260522-181526 foodgram" src="https://github.com/user-attachments/assets/fad59a43-ac9c-4429-b65c-2d0da112eada" />
 
 ##### Memory Management
 
-The memory chart shows the heap growing steadily from the moment the restaurant list loads, with several Garbage Collection events triggered shortly after (pink triangles), indicating that the allocation rate was high enough to prompt the runtime to reclaim memory. The blue dots represent memory allocation events that cluster at the start of the scenario, consistent with Flutter instantiating all restaurant card widgets at once. The orange segments show the Dart heap growing and stabilizing at an elevated level throughout the scroll, rather than staying flat, which confirms that objects are being created and held in memory for widgets that are not yet visible on screen. In an optimized implementation, the heap should remain flat during scroll as only the visible cards are constructed and the rest are discarded.
+The memory chart captured during the restaurant menu creation flow reveals two distinct Garbage Collection events, represented by the blue triangles, that align precisely with the two most computationally demanding moments of the process. The first GC event occurs immediately after the AI powered auto fill completes all the plate's fields, which is consistent with the expectation that the AI inference pipeline including image processing, model inference, and field population allocates a significant amount of short-lived objects in memory that the runtime must reclaim once the operation finishes. The second GC event is triggered at the moment the plate is added to the menu, suggesting that the persistence operation, state update, and possible UI rebuild involved in committing the new plate entry also generate enough memory pressure to force another garbage collection cycle. Notably, the blue area representing heap usage remains very low and stable throughout the entire flow, staying well below the orange dashed threshold line, which indicates that while the app does generate allocation bursts at key moments, it does not retain large amounts of memory and recovers cleanly after each GC event, a healthy memory behavior overall. Though the frequency and timing of GC events correlate directly with the jank spikes observed in the frame rendering charts for the same steps.
 
-<img width="1328" height="184" alt="image" src="https://github.com/user-attachments/assets/541f60e4-5c2c-4a19-8a76-02e32d2f1e07" />
+<img width="1632" height="224" alt="image" src="https://github.com/user-attachments/assets/cc5e32b1-f630-410a-a18f-a9529ea4bfd4" />
+
 
 ##### Threading
 
 The CPU flame chart recorded a total duration of 654.6ms with 381 samples at a 582Hz sampling rate, showing the UI thread under sustained load throughout the scenario. The dominant call stacks are RendererBinding.drawFrame, BuildOwner.buildScope, and PaintingContext.repaintComposited, which together indicate that Flutter is spending most of its time laying out and painting widgets on every frame. The presence of StatefulElement.performRebuild and Element.rebuild deep in the call tree confirms that the widget tree is being fully reconstructed during scroll rather than reusing existing elements. The ImageLoad entries visible mid-chart suggest that image decoding is also competing for UI thread time, adding to the frame budget pressure during scroll.
+ 
 
-<img width="1117" height="559" alt="image" src="https://github.com/user-attachments/assets/3ec4dfdd-a743-46fd-a11b-5b1613221f6f" />
 
 #### Problem Identification
 
