@@ -126,26 +126,26 @@ every frame.
 
 ## 3.2 Flutter
 
+### 3.2 Flutter
+
+| ID | Feature | Description | Related Functionality | Sprint |
+|----|---------|-------------|----------------------|--------|
+| F24 | Saved Restaurants and Meals | Allows users to save restaurants and dishes directly from the restaurant detail screen. Saved items are stored locally in SQLite and synchronized with Firestore when connectivity is available. The Saved screen displays both tabs in real time, and tapping any saved item navigates to the corresponding restaurant detail. | Local Storage — Caching — Eventual Connectivity | S4 |
+
 # 4. New views in app
 
 ## 4.1 Kotlin
 | ID | View | Description | Implemented By |
 |----|------|-------------|----------------|
-| V04 | Restaurant Management View | Owner-side view that allows restaurant managers to update occupied seats using the Capacity Management Card. These updates are saved to Firestore and reflected in real time for users. | Frank Garcia |
+| V01 | Restaurant Management View | Owner-side view that allows restaurant managers to update occupied seats using the Capacity Management Card. These updates are saved to Firestore and reflected in real time for users. | Frank Garcia |
 
 ## 4.2 Flutter 
 
 | ID | View | Description | Implemented By | Photo |
 |----|------|-------------|----------------|-------|
-| V01 | Saved View | Displays the restaurants and meals saved by the user, organized in two tabs. The Restaurants tab shows saved restaurant cards with name, rating, category, and distance. The Meals tab shows saved dish cards with name, restaurant, rating, and price. Tapping any card navigates directly to the corresponding restaurant detail screen. | Sebastian Palma | <img width="500" src="https://github.com/user-attachments/assets/c5935213-468b-4a76-ab8c-53f4e801dde1" /> <img width="500" src="https://github.com/user-attachments/assets/232d3da2-d0df-4d2f-ae17-0994b72eb7ba" /> |
+| V02 | Saved View | Displays the restaurants and meals saved by the user, organized in two tabs. The Restaurants tab shows saved restaurant cards with name, rating, category, and distance. The Meals tab shows saved dish cards with name, restaurant, rating, and price. Tapping any card navigates directly to the corresponding restaurant detail screen. | Sebastian Palma | <img width="500" src="https://github.com/user-attachments/assets/c5935213-468b-4a76-ab8c-53f4e801dde1" /> <img width="500" src="https://github.com/user-attachments/assets/232d3da2-d0df-4d2f-ae17-0994b72eb7ba" /> |
 
-# 5. New Bussines Questions
-
-| ID | Business Question | Type | Rationale | Implemented By |
-|----|-------------------|------|-----------|----------------|
-| BQ1 | What is the average number of AI-powered meal analyses performed per active user per week, and which nutritional categories appear most frequently in the results? | Type 4 – Benefits from Data | Tracks AI meal analysis usage per user to identify premium tier candidates and justify a subscription model. The most frequent nutritional categories in results enable FoodGram to offer targeted visibility packages to aligned restaurants, creating a monetization channel based on real user behavior. | Sebastian Palma |
-| BQ04 | What is the current occupancy level of the restaurant the user is considering before deciding where to eat? | Type 2 – Direct User Experience Improvement | Tracks whether users check live occupancy, available seats, menu stock, reviews, and location before choosing a restaurant. This helps evaluate if real-time restaurant details reduce uncertainty and support more informed decisions. | Frank Garcia |
-# 6. List all the functionalities and design details 
+# 5. List all the functionalities and design details 
 
 ## Features 
 
@@ -178,7 +178,7 @@ every frame.
 | BQ01 | Which food categories have the highest demand from users relative to the number of available restaurants? | Type 3 – Features Analysis | Reveals supply-demand gaps by category, allowing FoodGram to prioritize outreach to restaurants in underserved segments and justify category-based positioning fees. | Sebastian Palma | S2 |
 | BQ02 | What patterns of time and day of the week indicate when users are most likely to choose a restaurant? | Type 4 – Benefits from Data | Identifies peak decision-making moments to send targeted recommendations and allows restaurants to pay for premium visibility during high-conversion windows. | Sebastian Palma | S3 |
 | BQ03 | What is the average number of AI-powered meal analyses performed per active user per week, and which nutritional categories appear most frequently in the results? | Type 4 – Benefits from Data | Tracks AI meal analysis usage per user to identify premium tier candidates and justify a subscription model. The most frequent nutritional categories in results enable FoodGram to offer targeted visibility packages to aligned restaurants, creating a monetization channel based on real user behavior. | Sebastian Palma | S4 |
+| BQ04 | What is the current occupancy level of the restaurant the user is considering before deciding where to eat? | Type 2 – Direct User Experience Improvement | Tracks whether users check live occupancy, available seats, menu stock, reviews, and location before choosing a restaurant. This helps evaluate if real-time restaurant details reduce uncertainty and support more informed decisions. | Frank Garcia | S4 |
 
-
-# 7. Ethics video
+# 6. Ethics video
 
