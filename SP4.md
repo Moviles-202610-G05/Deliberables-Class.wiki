@@ -184,13 +184,13 @@ The fix consists of splitting the single `SliverToBoxAdapter` into two separate 
 
 ##### GPU Rendering
 
-The frame timeline shows a significant reduction in jank across all three moments of the scenario. The initial load still presents some jank frames as the first visible cards are constructed, averaging 57 FPS. However, the scroll downward and scroll upward captures show a completely clean timeline with no orange frames and a stable 59 FPS average, confirming that the rendering thread is no longer under pressure during scroll now that only the visible cards are being built on each frame.
+The frame timeline shows a significant reduction in jank across all three moments of the scenario. The initial load still presents some jank frames as the view is being constructed, averaging 57 FPS. Also, taking the photo and auto-completion of the dish have improved drastically, still averaging 57 FPS and showing only one spike of jank. Ading and showing the menu in the menu view has also improved, before it had several orange spikes representing slow frames, and now it only has three spikes with an average of 57 FPS.
 
-<img width="1843" height="161" alt="image" src="https://github.com/user-attachments/assets/6bab10a0-ae73-4d02-97fb-e82091a842d2" />
+<img width="1857" height="151" alt="image" src="https://github.com/user-attachments/assets/4d7d6204-c817-4515-99b6-443deecb0dbb" />
 
-<img width="1811" height="150" alt="image" src="https://github.com/user-attachments/assets/d75b051d-8093-4bb9-a003-6b948dc47eee" />
+<img width="1847" height="146" alt="image" src="https://github.com/user-attachments/assets/18b86eda-ec32-4da9-adb1-46a035c405f7" />
 
-<img width="1837" height="149" alt="image" src="https://github.com/user-attachments/assets/cf3cc56d-c164-47fe-83cc-eedbd46e0801" />
+<img width="1841" height="152" alt="image" src="https://github.com/user-attachments/assets/3cd0558d-6ec5-4942-a6fc-f956690c51fc" />
 
 
 
