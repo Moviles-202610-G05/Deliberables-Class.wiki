@@ -170,15 +170,25 @@ The CPU Flame Chart for the restaurant menu creation flow of execution shows tha
 
 #### Problem Identification
 
-The "Add Menu" screen constructs its plate list using a Column widget that renders all plate entries unconditionally, rather than leveraging a lazy rendering strategy. Since Column has no concept of viewport visibility, every plate card in the list — each containing an AI-generated image, auto-filled text fields, price badges, and nested interactive widgets — is built, laid out, and painted in its entirety on every rebuild, regardless of whether it is actually visible on screen. This becomes particularly costly during the restaurant menu creation flow, where state changes triggered by the AI auto-fill operation and the plate addition action cause the entire Column to be marked dirty and reconstructed from scratch. With each plate card carrying a substantial widget subtree, the cumulative layout and paint work grows linearly with the number of plates in the menu, producing the sustained jank spikes and deep repaint chains clearly visible in both the frame rendering charts and the CPU Flame Chart. 
+The Add Menu screen have a critical rendering anti-pattern, the menu item list is built using a spread operator (...menuItems.map(...)) directly inside a Column, which is itself wrapped inside a SliverToBoxAdapter. Unlike ListView.builder, a Column has absolutely no concept of viewport visibility or lazy instantiation it unconditionally constructs, lays out, and paints every single child widget in the list on every setState call, regardless of whether the item is visible on screen. This becomes especially destructive in this flow because setState is triggered aggressively, once when the AI auto-fill completes, once when the image is selected, once when the category dropdown changes, and once when the stock toggle is flipped meaning the entire item list is fully rebuilt multiple times during a single plate creation session. Additionally, the parent screen calls presenterMenu.darMenu() inside didChangeDependencies(), which fires on every dependency change causing redundant network fetches and additional setState calls that force yet another full rebuild of the Column and all its children. With each menu card containing a NetworkImage, nested Column widgets, and an IconButton, the cumulative layout and paint cost grows linearly with the number of dishes in the menu, directly producing the sustained jank bursts and deep repaint chains captured in both the frame rendering charts and the CPU Flame Chart.
 
-<img width="886" height="898" alt="image" src="https://github.com/user-attachments/assets/a3461792-ed05-43c7-96ca-e79a8eee94d5" />
+<img width="621" height="469" alt="image" src="https://github.com/user-attachments/assets/953f7af6-39d5-413c-8141-d4b9091ba5da" />
+
+<img width="281" height="112" alt="image" src="https://github.com/user-attachments/assets/3e1c200d-5088-468e-b8df-13ac63b4e120" />
+
+<img width="842" height="446" alt="image" src="https://github.com/user-attachments/assets/a9f49be1-ae39-4db9-98cc-7c2e7bec6998" />
+
+
 
 #### Optimization Applied
 
-The fix consists of splitting the single `SliverToBoxAdapter` into two separate slivers within the existing `CustomScrollView`. The static content (the recommended section and spacing) remains in a `SliverToBoxAdapter`, while the restaurant list is moved into a `SliverList` with a `SliverChildBuilderDelegate`. This restores true lazy rendering, meaning Flutter now builds only the cards visible in the viewport on demand, discarding them when they scroll out of view and reconstructing them only when needed.
+The optimizations applied to both screens targeted four specific sources of unnecessary rebuild and repaint work identified in the CPU Flame Chart and frame rendering charts. The most impactful change was extracting the entire form into a dedicated StatelessWidget called _FormContent, so that toggling _isLoading no longer tears down and recreates the full form subtree Flutter now swaps only the loading indicator node while leaving the form element tree intact. The second optimization removed didChangeDependencies as a fetch trigger, replacing it with a single presenterMenu.darMenu() call inside initState, eliminating the redundant network requests and cascading setState calls that were forcing full list rebuilds on every theme or locale change. The third optimization extracted _MenuItemCard as a dedicated StatelessWidget wrapped in a RepaintBoundary, so that adding a new dish to the list only repaints the new card's layer, rather than invalidating and repainting every existing card in the Column. Finally, the redundant setState wrapping a presenter call in _addDishToMenu was removed, preventing a full widget rebuild from being triggered before any local state had actually changed.
 
-<img width="886" height="898" alt="image" src="https://github.com/user-attachments/assets/b29cf275-6160-47a7-ad70-325e398d5e04" />
+<img width="646" height="280" alt="image" src="https://github.com/user-attachments/assets/ccc689ba-c267-4022-8ceb-e6a2eed13b1d" />
+<img width="450" height="144" alt="image" src="https://github.com/user-attachments/assets/cfc992a6-b8e0-43ac-a3e3-a6a657f74165" />
+<img width="430" height="124" alt="image" src="https://github.com/user-attachments/assets/26b8f92c-b4c4-421d-8740-a6ef7b5c7e25" />
+
+
 
 #### Performance Results
 
@@ -197,21 +207,23 @@ The frame timeline shows a significant reduction in jank across all three moment
 ##### Overdrawing
 
 The overdraw level remains at level 1 (blue), consistent with the before results. This confirms that overdraw was never the source of the performance issue and that the optimization did not introduce any additional pixel painting cost.
+<img width="572" height="1286" alt="Screenshot_20260522-181547 foodgram" src="https://github.com/user-attachments/assets/ab5c9c6a-6aa8-4caf-b36a-837337eb20cf" />
+<img width="572" height="1286" alt="Screenshot_20260522-213001 foodgram" src="https://github.com/user-attachments/assets/f42c022c-5ad7-4894-bbb3-21e813830d62" />
 
-<img width="572" height="1286" alt="image" src="https://github.com/user-attachments/assets/f35c35f3-b5e0-4dfd-8225-903d4a586574" />
 
-##### Memory Management
+##### Mem
 
-The heap profile shows a noticeably flatter line throughout the scenario compared to the before results. Memory allocations are concentrated at the initial load and remain stable during scroll, as Flutter is now only instantiating the cards currently visible on screen. The Garbage Collection events are still present but less frequent, indicating a lower allocation rate overall.
+Memory Management
 
-<img width="1328" height="184" alt="image" src="https://github.com/user-attachments/assets/bbcd2d55-efed-4738-99d5-0dca0c750cd3" />
+The heap profile shows no improvement or degradation. As we talked about before, the pattern visible in the graph is not concerning, showing only minor issues in memory management. The only noticeable events are the garbage collections (GC), but these are not a major problem, as they do not happen frequently, occuring only when switching views.
+
+<img width="1845" height="198" alt="image" src="https://github.com/user-attachments/assets/c20f61a2-d32d-42aa-bd7d-85ebf7aef9d5" />
 
 ##### Threading
 
-The CPU flame chart recorded 173 samples compared to 381 before the optimization, with the sampling rate dropping from 582Hz to 197Hz across a similar duration. This represents a reduction of more than 50 percent in CPU activity during the scenario. The call tree no longer shows deep chains of StatefulElement.performRebuild entries during scroll, confirming that the widget tree is no longer performing full list reconstructions on 
-every frame.
+The original chart was dominated by a large, continuous BuildOwner.buildScope block spanning almost the entire capture, with deep call stacks. This indicates that the entire form subtree and loading indicator were being repeatedly rebuilt on every state change. In the optimized chart, the same pipeline is still present, but the BuildOwner.buildScope block is now confined to a much narrower section on the right side, showing that widget rebuilds are significantly less frequent and more localized to only the parts of the UI that actually changed. The _CircularProgressIndicator rebuild chain still appears, but it is limited to a single bounded execution rather than recurring throughout the entire timeline. The left side of the new chart is now mainly composed of PipelineOwner.flushPaint and compositing operations, which is expected and indicates healthy rendering behavior. This confirms that splitting _FormContent into a stateless widget and removing the redundant setState call successfully reduced unnecessary rebuild propagation across the widget tree.
 
-<img width="1117" height="559" alt="image" src="https://github.com/user-attachments/assets/52533162-9c53-439b-ad64-9743c95f459c" />
+<img width="1845" height="976" alt="image" src="https://github.com/user-attachments/assets/256fb69b-15c2-452f-9408-b8d32e9fd2df" />
 
 # 3. New features in app
 
