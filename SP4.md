@@ -235,6 +235,9 @@ The original chart was dominated by a large, continuous BuildOwner.buildScope bl
 | F21 | Real-Time Menu Availability | Displays dishes with `In Stock` and `Out of Stock` status so users know what is available before going to the restaurant. | Type 2 Business Question | S4 |
 | F22 | Restaurant Detail Data Synchronization | Uses Firestore Snapshot Listeners and FCM refresh strategy to keep restaurant information updated while the detail screen is active. | Eventual Connectivity — Multi-threading | S4 |
 | F23 | Restaurant Management View | Owner-side screen where restaurant managers can update live restaurant capacity. | Real-Time Information Feature | S4 |
+| F24 | Favorites / Saved Restaurants | Lets users save restaurants to a personal list and access them later quickly. | User Experience Support Feature | S4 |
+| F25 | Review and Rating System | Enables users to rate restaurants and leave comments after visiting. | Social Feature | S4 |
+
 
 ## 3.2 Flutter
 
