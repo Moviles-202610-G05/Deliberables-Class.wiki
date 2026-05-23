@@ -255,6 +255,8 @@ The original chart was dominated by a large, continuous BuildOwner.buildScope bl
 | ID | View | Description | Implemented By |
 |----|------|-------------|----------------|
 | V01 | Restaurant Management View | Owner-side view that allows restaurant managers to update occupied seats using the Capacity Management Card. These updates are saved to Firestore and reflected in real time for users. | Frank Garcia |
+| V02 | Favorites View | Displays all saved restaurants in one place for fast access. | Angel Restrepo |
+| V03 | Reviews View | Shows user ratings, comments, and photo reviews for each restaurant. | Angel Restrepo |
 
 ## 4.2 Flutter 
 
