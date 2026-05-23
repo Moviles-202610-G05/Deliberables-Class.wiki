@@ -305,6 +305,7 @@ The original chart was dominated by a large, continuous BuildOwner.buildScope bl
 | BQ05 | How many photos does the users take to be analised by the AI that tels how many caloris the food have? | Type 3 – Features Analysis | This question let us know if the feature of analysing how many calories the food have is being used or not. | Miguel Castillo | S3 |
 | BQ06 |How many times does the user cliks on the first restaurant that appears in the secction of restaurants comper to the rest? | Type 4 – Benefits from Data | This question let us understand if the first restaurant that appears in the section of restaurants is clik and if it is clik alot we could charge diferent restaurantes to appier there | Miguel castillo | S2 |
 | BQ07 |What percentage of users who open a restaurant profile click “Save” for at least one restaurant during that session? | Type 3 – Features Analysis| This will allow us to know if users find the offer attractive enough to save some restaurants to view in future sessions. | Miguel castillo | S4 |
+| BQ08 |Which restaurants receive the highest average ratings and the most review interactions from users? | Type 4 – Benefits from Data| This identifies the most valued restaurants in the platform and can support premium visibility or ranking strategies.| Angel Restrepo | S4 |
 
 # 6. Ethics video
 https://youtu.be/EwKVIpsz5yU
