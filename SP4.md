@@ -149,9 +149,9 @@ Image 3
 
 The overdraw analysis reveals that the interface is mostly rendered at level 1 (blue), indicating that pixels are generally painted only once throughout the screen. This suggests that excessive pixel redrawing is not a significant issue in this case. Instead, the main performance bottleneck is related to the creation and rebuilding of widgets, which contributes more to the rendering overhead than the painting process itself in the diferent screens.
 
-<img width="1080" height="2400" alt="Screenshot_20260522-180947 foodgram" src="https://github.com/user-attachments/assets/d6289be7-0fbd-4b9a-936f-8b0d6e03b8fa" />
+<img width="572" height="1286" alt="Screenshot_20260522-180947 foodgram" src="https://github.com/user-attachments/assets/d6289be7-0fbd-4b9a-936f-8b0d6e03b8fa" />
 
-<img width="1080" height="2400" alt="Screenshot_20260522-181526 foodgram" src="https://github.com/user-attachments/assets/fad59a43-ac9c-4429-b65c-2d0da112eada" />
+<img width="572" height="1286" alt="Screenshot_20260522-181526 foodgram" src="https://github.com/user-attachments/assets/fad59a43-ac9c-4429-b65c-2d0da112eada" />
 
 ##### Memory Management
 
@@ -162,7 +162,7 @@ The memory chart captured during the restaurant menu creation flow reveals two d
 
 ##### Threading
 
-The CPU Flame Chart for the restaurant menu creation flow, about 3 seconds, of execution shows that most processing time is spent in Flutter’s UI rendering pipeline, especially during frame drawing _drawFrame and related SchedulerBinding calls. A large portion of CPU usage comes from BuildOwner.buildScope and _flushDirtyElements, indicating frequent and heavy widget rebuilds triggered by the AI auto-fill updating multiple form fields at once. The chart also shows animated widgets, such as ListenableBuilder and CircularProgressIndicator contributing to continuous rebuild pressure. On the rendering side, functions like PipelineOwner.flushPaint and repaintCompositedChild suggest significant repainting of UI layers caused by those updates. Overall, the performance issue is mainly due to excessive widget rebuilding and repeated repaints, while the gaps in execution likely correspond to waiting periods such as network or AI processing.
+The CPU Flame Chart for the restaurant menu creation flow of execution shows that most processing time is spent in Flutter’s UI rendering pipeline, especially during frame drawing _drawFrame and related SchedulerBinding calls. A large portion of CPU usage comes from BuildOwner.buildScope and _flushDirtyElements, indicating frequent and heavy widget rebuilds triggered by the AI auto-fill updating multiple form fields at once. The chart also shows animated widgets, such as ListenableBuilder and CircularProgressIndicator contributing to continuous rebuild pressure. On the rendering side, functions like PipelineOwner.flushPaint and repaintCompositedChild suggest significant repainting of UI layers caused by those updates. Overall, the performance issue is mainly due to excessive widget rebuilding and repeated repaints, while the gaps in execution likely correspond to waiting periods such as network or AI processing.
 
 <img width="1832" height="932" alt="image" src="https://github.com/user-attachments/assets/4725f2e5-e94e-450f-995f-9a02ba477b3a" />
 
@@ -186,11 +186,13 @@ The fix consists of splitting the single `SliverToBoxAdapter` into two separate 
 
 The frame timeline shows a significant reduction in jank across all three moments of the scenario. The initial load still presents some jank frames as the first visible cards are constructed, averaging 57 FPS. However, the scroll downward and scroll upward captures show a completely clean timeline with no orange frames and a stable 59 FPS average, confirming that the rendering thread is no longer under pressure during scroll now that only the visible cards are being built on each frame.
 
-<img width="1119" height="140" alt="image" src="https://github.com/user-attachments/assets/30984aeb-9c3b-4e37-9ede-3a2f1fb12dea" />
+<img width="1843" height="161" alt="image" src="https://github.com/user-attachments/assets/6bab10a0-ae73-4d02-97fb-e82091a842d2" />
 
-<img width="1119" height="140" alt="image" src="https://github.com/user-attachments/assets/f0490879-4ae8-4d76-aa5e-bc432c8bed69" />
+<img width="1811" height="150" alt="image" src="https://github.com/user-attachments/assets/d75b051d-8093-4bb9-a003-6b948dc47eee" />
 
-<img width="1119" height="140" alt="image" src="https://github.com/user-attachments/assets/f79cdbbf-8b76-48a5-b1bf-c2975360e478" />
+<img width="1837" height="149" alt="image" src="https://github.com/user-attachments/assets/cf3cc56d-c164-47fe-83cc-eedbd46e0801" />
+
+
 
 ##### Overdrawing
 
