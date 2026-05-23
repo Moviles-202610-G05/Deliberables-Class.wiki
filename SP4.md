@@ -279,4 +279,4 @@ every frame.
 | BQ04 | What is the current occupancy level of the restaurant the user is considering before deciding where to eat? | Type 2 – Direct User Experience Improvement | Tracks whether users check live occupancy, available seats, menu stock, reviews, and location before choosing a restaurant. This helps evaluate if real-time restaurant details reduce uncertainty and support more informed decisions. | Frank Garcia | S4 |
 
 # 6. Ethics video
-
+https://youtu.be/EwKVIpsz5yU
