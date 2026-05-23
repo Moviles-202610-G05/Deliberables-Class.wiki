@@ -297,6 +297,8 @@ The original chart was dominated by a large, continuous BuildOwner.buildScope bl
 | BQ02 | What patterns of time and day of the week indicate when users are most likely to choose a restaurant? | Type 4 – Benefits from Data | Identifies peak decision-making moments to send targeted recommendations and allows restaurants to pay for premium visibility during high-conversion windows. | Sebastian Palma | S3 |
 | BQ03 | What is the average number of AI-powered meal analyses performed per active user per week, and which nutritional categories appear most frequently in the results? | Type 4 – Benefits from Data | Tracks AI meal analysis usage per user to identify premium tier candidates and justify a subscription model. The most frequent nutritional categories in results enable FoodGram to offer targeted visibility packages to aligned restaurants, creating a monetization channel based on real user behavior. | Sebastian Palma | S4 |
 | BQ04 | What is the current occupancy level of the restaurant the user is considering before deciding where to eat? | Type 2 – Direct User Experience Improvement | Tracks whether users check live occupancy, available seats, menu stock, reviews, and location before choosing a restaurant. This helps evaluate if real-time restaurant details reduce uncertainty and support more informed decisions. | Frank Garcia | S4 |
+| BQ05 | How many photos does the users take to be analised by the AI that tels how many caloris the food have? | This question let us know if the feature of analysing how many calories the food have is being used or not. | Frank Garcia | S3 |
+
 
 # 6. Ethics video
 https://youtu.be/EwKVIpsz5yU
