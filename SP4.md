@@ -113,7 +113,7 @@ every frame.
 <img width="1117" height="559" alt="image" src="https://github.com/user-attachments/assets/52533162-9c53-439b-ad64-9743c95f459c" />
 
 
-### Creating the menu — Lazy Rendering (Sebastian Palma)
+### Creating the menu (Miguel Castillo)
 
 #### Scenario Definition
 
@@ -243,6 +243,8 @@ The original chart was dominated by a large, continuous BuildOwner.buildScope bl
 | ID | Feature | Description | Related Functionality | Sprint |
 |----|---------|-------------|----------------------|--------|
 | F24 | Saved Restaurants and Meals | Allows users to save restaurants and dishes directly from the restaurant detail screen. Saved items are stored locally in SQLite and synchronized with Firestore when connectivity is available. The Saved screen displays both tabs in real time, and tapping any saved item navigates to the corresponding restaurant detail. | Local Storage — Caching — Eventual Connectivity | S4 |
+| F25 | Posts Feed | Allows users to view posts from other users within the app.The post can include text, images, or other media. | Local Storage — Caching — Eventual Connectivity | S4 |
+| F25 | User post| Allows users to create and publish a post within the app. The post can include text, images, or other media, and becomes visible to other users in the feed once published. | multi-threading | S4 |
 
 # 4. New views in app
 
@@ -256,6 +258,8 @@ The original chart was dominated by a large, continuous BuildOwner.buildScope bl
 | ID | View | Description | Implemented By | Photo |
 |----|------|-------------|----------------|-------|
 | V02 | Saved View | Displays the restaurants and meals saved by the user, organized in two tabs. The Restaurants tab shows saved restaurant cards with name, rating, category, and distance. The Meals tab shows saved dish cards with name, restaurant, rating, and price. Tapping any card navigates directly to the corresponding restaurant detail screen. | Sebastian Palma | <img width="500" src="https://github.com/user-attachments/assets/c5935213-468b-4a76-ab8c-53f4e801dde1" /> <img width="500" src="https://github.com/user-attachments/assets/232d3da2-d0df-4d2f-ae17-0994b72eb7ba" /> |
+| V03 | Posts feed View | Displays the posts created by users within the app, organized in a scrollable feed. Each post includes content such as text, images, or media, along with basic interaction details like author information and engagement. | Miguel Castillo |  |
+| V04 | add post View |Displays a post creation view containing a form where users can compose and publish content. The form includes input fields for text, options to attach images or media, and controls to submit or cancel the post. Once completed and submitted, the post is published and becomes visible in the user feed | Miguel Castillo |  |
 
 # 5. List all the functionalities and design details 
 
@@ -282,6 +286,8 @@ The original chart was dominated by a large, continuous BuildOwner.buildScope bl
 | F17 | Food Image Caching in Meal Cards | Food images from analyzed meals are displayed and temporarily cached during the active app session. Once the app is restarted, the images are cleared from the cache. | Caching | S3 |
 | F18 | Offline Restaurant Screen Access | Restaurant feed data (names, menus, ratings, images metadata) is cached locally in SQLite and displayed when there is no internet connection. Once the app restarts, the cached data remains available until it is refreshed or overwritten upon reconnection. | SQLite — Local Storage | S3 |
 | F19 | Offline Restaurant/User Creation | Restaurant profiles and user account creation data are stored locally in file-based storage when there is no internet connection. Once synchronization is successful after reconnection, the local files are deleted or marked as synchronized. | File-Based Storage | S3 |
+| F25 | Posts Feed | Allows users to view posts from other users within the app.The post can include text, images, or other media. | Local Storage — Caching — Eventual Connectivity | S4 |
+| F25 | User post| Allows users to create and publish a post within the app. The post can include text, images, or other media, and becomes visible to other users in the feed once published. | multi-threading | S4 |
 
 ## All Business Questions
 
